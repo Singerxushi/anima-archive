@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T06:40:40.799Z",
+  "updatedAt": "2026-12-30T05:45:28.236Z",
   "timezone": "Asia/Shanghai",
   "schedule": "Every day at 08:00 UTC+8 (GitHub Actions cron: 0 0 * * *)",
   "sources": [
@@ -9,7 +9,7 @@
       "type": "rss",
       "url": "https://rss.arxiv.org/rss/quant-ph",
       "ok": true,
-      "count": 0
+      "count": 40
     },
     {
       "id": "arxiv-q-bio-nc",
@@ -17,7 +17,7 @@
       "type": "rss",
       "url": "https://rss.arxiv.org/rss/q-bio.NC",
       "ok": true,
-      "count": 0
+      "count": 12
     },
     {
       "id": "psyarxiv-psychoanalysis",
@@ -37,6 +37,1046 @@
     }
   ],
   "items": [
+    {
+      "id": "arxiv:2509.20216",
+      "title": "An Ising model on multilayer networks with heterogeneous layers",
+      "subtitle": "ARXIV · Q-BIO.NC · PREPRINT SIGNAL",
+      "category": "RESEARCH FEED / 研究动态",
+      "source": "arXiv",
+      "sourceId": "arxiv-q-bio-nc",
+      "sourceCategory": "arXiv · q-bio.NC",
+      "author": "Suman S. Kulkarni, Christopher W. Lynn, Mason A. Porter, Dani S. Bassett",
+      "date": "2026.12.30",
+      "publishedAt": "2026-12-30T05:45:11.462Z",
+      "summary": "arXiv:2509.20216v2 Announce Type: replace-cross Abstract: Multilayer networks provide a framework to study complex systems with multiple types of interactions, multiple dynamical processes, and/or multiple subsystems. When studying a dynamical process on a multilayer network, it is important to consider how both layer structure and cross-layer heterogeneities impact the dynamics. As a concrete example, we study a multilayer Ising model and investigate how network structure affects its qualitative features. We focus primarily on multiplex networks, which are multilayer networks in which interlayer edges occur only between manifestations of the same entity on different layers, although we also consider one real-world example with a more general multilayer structure. We use numerical simulations and a mean-field approximation to examine the steady-state behavior of the Ising dynamics as a function of temperature (which is a key model parameter) for a variety of two-layer multilayer networks from both synthetic and real-world networks. We examine both the steady-state behavior and a metastable configuration in which the two layers are anti-aligned, and we explore the effects of interlayer coupling strength and structural heterogeneities. In our synthetic multilayer networks with core--periphery structure, we illustrate that interlayer edges that involve peripheral nodes exert more influence on both overall magnetization and individual-layer magnetizations than interlayer edges that involve only core nodes. Finally, we study our multilayer Ising model on real-world multilayer networks from biological and social systems. Our work illustrates how cross-layer heterogeneities in multilayer networks influences dynamics on such networks.",
+      "content": "arXiv:2509.20216v2 Announce Type: replace-cross Abstract: Multilayer networks provide a framework to study complex systems with multiple types of interactions, multiple dynamical processes, and/or multiple subsystems. When studying a dynamical process on a multilayer network, it is important to consider how both layer structure and cross-layer heterogeneities impact the dynamics. As a concrete example, we study a multilayer Ising model and investigate how network structure affects its qualitative features. We focus primarily on multiplex networks, which are multilayer networks in which interlayer edges occur only between manifestations of the same entity on different layers, although we also consider one real-world example with a more general multilayer structure. We use numerical simulations and a mean-field approximation to examine the steady-state behavior of the Ising dynamics as a function of temperature (which is a key model parameter) for a variety of two-layer multilayer networks from both synthetic and real-world networks. We examine both the steady-state behavior and a metastable configuration in which the two layers are anti-aligned, and we explore the effects of interlayer coupling strength and structural heterogeneities. In our synthetic multilayer networks with core--periphery structure, we illustrate that interlayer edges that involve peripheral nodes exert more influence on both overall magnetization and individual-layer magnetizations than interlayer edges that involve only core nodes. Finally, we study our multilayer Ising model on real-world multilayer networks from biological and social systems. Our work illustrates how cross-layer heterogeneities in multilayer networks influences dynamics on such networks.",
+      "tags": [
+        "arXiv",
+        "q-bio-nc"
+      ],
+      "url": "https://arxiv.org/abs/2509.20216",
+      "pdfUrl": "https://arxiv.org/pdf/2509.20216"
+    },
+    {
+      "id": "arxiv:2511.22828",
+      "title": "Fast dynamical similarity analysis",
+      "subtitle": "ARXIV · Q-BIO.NC · PREPRINT SIGNAL",
+      "category": "RESEARCH FEED / 研究动态",
+      "source": "arXiv",
+      "sourceId": "arxiv-q-bio-nc",
+      "sourceCategory": "arXiv · q-bio.NC",
+      "author": "Arman Behrad, Mitchell Ostrow, Mohammad Taha Fakharian, Ila Fiete, Christian Beste, Shervin Safavi",
+      "date": "2026.12.30",
+      "publishedAt": "2026-12-30T05:45:11.462Z",
+      "summary": "arXiv:2511.22828v3 Announce Type: replace-cross Abstract: To understand how nonlinear dynamical systems process information, it is essential to compare their underlying dynamics across diverse biological and artificial systems and at large scales. Existing approaches, however, face a fundamental trade-off: geometric similarity methods scale efficiently but do not directly capture governing dynamics, whereas dynamical-similarity methods are more faithful to those dynamics but are often computationally prohibitive at scale. Here, we introduce fast dynamical similarity analysis (fastDSA), which brings the best of both worlds: a computationally efficient and accurate distance metric that combines the scalability of geometric similarity methods with the fidelity of dynamical-similarity approaches. fastDSA is built on modern computational methods from random matrix theory, nonlinear optimization, and Koopman operator theory. Across multiple systems, we demonstrate that fastDSA is highly efficient and sensitive to real differences in the systems' dynamics. Its computational scalability is illustrated by a benchmark of 4,320 recurrent neural networks involving more than nine million pairwise comparisons. We further apply fastDSA to brain-wide neural recordings during decision-making, revealing characteristic reconfiguration in neural dynamics across task stages and behavioral conditions. FastDSA therefore enables large-scale analyses of a wide range of nonlinear dynamical systems, consequently extending the practical scope of dynamical similarity analysis.",
+      "content": "arXiv:2511.22828v3 Announce Type: replace-cross Abstract: To understand how nonlinear dynamical systems process information, it is essential to compare their underlying dynamics across diverse biological and artificial systems and at large scales. Existing approaches, however, face a fundamental trade-off: geometric similarity methods scale efficiently but do not directly capture governing dynamics, whereas dynamical-similarity methods are more faithful to those dynamics but are often computationally prohibitive at scale. Here, we introduce fast dynamical similarity analysis (fastDSA), which brings the best of both worlds: a computationally efficient and accurate distance metric that combines the scalability of geometric similarity methods with the fidelity of dynamical-similarity approaches. fastDSA is built on modern computational methods from random matrix theory, nonlinear optimization, and Koopman operator theory. Across multiple systems, we demonstrate that fastDSA is highly efficient and sensitive to real differences in the systems' dynamics. Its computational scalability is illustrated by a benchmark of 4,320 recurrent neural networks involving more than nine million pairwise comparisons. We further apply fastDSA to brain-wide neural recordings during decision-making, revealing characteristic reconfiguration in neural dynamics across task stages and behavioral conditions. FastDSA therefore enables large-scale analyses of a wide range of nonlinear dynamical systems, consequently extending the practical scope of dynamical similarity analysis.",
+      "tags": [
+        "arXiv",
+        "q-bio-nc"
+      ],
+      "url": "https://arxiv.org/abs/2511.22828",
+      "pdfUrl": "https://arxiv.org/pdf/2511.22828"
+    },
+    {
+      "id": "arxiv:2612.46087",
+      "title": "A high-performance language neuroprosthesis using precentral gyrus activity",
+      "subtitle": "ARXIV · Q-BIO.NC · PREPRINT SIGNAL",
+      "category": "RESEARCH FEED / 研究动态",
+      "source": "arXiv",
+      "sourceId": "arxiv-q-bio-nc",
+      "sourceCategory": "arXiv · q-bio.NC",
+      "author": "Zachery M. Fogg (University of California, Davis - Department of Neurological Surgery), Nicholas S. Card (University of California, Davis - Department of Neurological Surgery), Jeremy D. Yeaton (University of California, Davis - Department of Neurological Surgery), Carrina Iacobacci (University of California, Davis - Department of Neurological Surgery), Tiffany Brailow (University of California, Davis - Department of Neurological Surgery), Beatrice Lowman (University of California, Davis - Department of Neurological Surgery), Leigh R. Hochberg (Center for Neurotechnology and Neurorecovery, Department of Neurology, Neuroscience Institute, Mass General Brigham, Harvard Medical School, Boston, MA, School of Engineering and Carney Institute for Brain Science, Brown University, Providence, RI, USA, VA Center for Neurorestoration and Neurotechnology, Rehabilitation Research Development and Translation Service, Department of Veterans Affairs, Providence, RI, USA), David M. Brandman (University of California, Davis - Department of Neurological Surgery), Sergey D. Stavisky (University of California, Davis - Department of Neurological Surgery)",
+      "date": "2026.12.30",
+      "publishedAt": "2026-12-30T05:45:11.461Z",
+      "summary": "arXiv:2612.46087v1 Announce Type: new Abstract: Many people with language disorders, including poststroke aphasia, are unlikely to benefit from neuroprostheses that decode only speech-motor neural correlates. This motivates developing neuroprostheses that can decode a wide range of linguistic representations. We developed a prototype language neuroprosthesis in a participant with dysarthria due to ALS and intact language. An encoder mapped activity from 256 microelectrodes in the left precentral gyrus carrying both speech-motor and higher-level linguistic information to embeddings that encoded a broad set of linguistic features. The embeddings grouped held-out sentences and words by meaning and supported 88% accurate sentence retrieval among 122,000 candidates. Sentence-specific information emerged in the embeddings earlier than in a phoneme-based speech decoder and boosted speech-motor decoding accuracy. In closed-loop evaluation, the participant rated the output of a generative decoder that converted these embeddings into text as conveying his intended meaning on 87% of sentence trials. These results lay a foundation for communication neuroprostheses for people with language disorders.",
+      "content": "arXiv:2612.46087v1 Announce Type: new Abstract: Many people with language disorders, including poststroke aphasia, are unlikely to benefit from neuroprostheses that decode only speech-motor neural correlates. This motivates developing neuroprostheses that can decode a wide range of linguistic representations. We developed a prototype language neuroprosthesis in a participant with dysarthria due to ALS and intact language. An encoder mapped activity from 256 microelectrodes in the left precentral gyrus carrying both speech-motor and higher-level linguistic information to embeddings that encoded a broad set of linguistic features. The embeddings grouped held-out sentences and words by meaning and supported 88% accurate sentence retrieval among 122,000 candidates. Sentence-specific information emerged in the embeddings earlier than in a phoneme-based speech decoder and boosted speech-motor decoding accuracy. In closed-loop evaluation, the participant rated the output of a generative decoder that converted these embeddings into text as conveying his intended meaning on 87% of sentence trials. These results lay a foundation for communication neuroprostheses for people with language disorders.",
+      "tags": [
+        "arXiv",
+        "q-bio-nc"
+      ],
+      "url": "https://arxiv.org/abs/2612.46087",
+      "pdfUrl": "https://arxiv.org/pdf/2612.46087"
+    },
+    {
+      "id": "arxiv:2612.46501",
+      "title": "An analytically tractable spiking neuron model with tunable bandwidth and efficiency of population coding",
+      "subtitle": "ARXIV · Q-BIO.NC · PREPRINT SIGNAL",
+      "category": "RESEARCH FEED / 研究动态",
+      "source": "arXiv",
+      "sourceId": "arxiv-q-bio-nc",
+      "sourceCategory": "arXiv · q-bio.NC",
+      "author": "Wei Wei, Andreas Neef, Fred Wolf",
+      "date": "2026.12.30",
+      "publishedAt": "2026-12-30T05:45:11.461Z",
+      "summary": "arXiv:2612.46501v1 Announce Type: new Abstract: Cortical neurons can transmit fast changing signals efficiently and faithfully at the level of cortical populations. Experiments have firmly established that in many neuron populations the cutoff fre- quencies of such population codes are much higher than the reverse membrane time constants or the average firing rates of individual neurons. Previous numerical and biophysical studies demonstrate that the dynamics of action potential (AP) initiation plays a pivotal role in shaping bandwidth and efficiency of dynamical population coding. Here we introduce an analytically solvable spiking neuron model constructed to support understanding the influence of AP onset dynamics on the operation of cortical populations and recurrent circuits. The stationary and linear responses are obtained analytically in the limit of short synaptic current time constants. We introduce a novel spike time renormalization procedure, by which the response functions become independent of the absorbing boundary at the formal spike threshold. We show that by this renormalization all known artifacts induced by the absorbing boundary are eliminated. The model exhibits a novel exponential decay of the transmission functions that enables rigid control over the presence or absence of high frequency components in the populations output firing rate. We further characterize correlation gain by cal- culating the correlation of the spike trains of pairs of model neurons receiving weakly correlated common input. Fast AP initiation can enhance the high frequency part of the cross-spectrum and sharpen and increase the peak of the correlation function. Peak correlations also increase with mean firing rate. Our results corroborate the role of AP onset dynamics as a key determinant of the signal encoding capacity of cortical population codes.",
+      "content": "arXiv:2612.46501v1 Announce Type: new Abstract: Cortical neurons can transmit fast changing signals efficiently and faithfully at the level of cortical populations. Experiments have firmly established that in many neuron populations the cutoff fre- quencies of such population codes are much higher than the reverse membrane time constants or the average firing rates of individual neurons. Previous numerical and biophysical studies demonstrate that the dynamics of action potential (AP) initiation plays a pivotal role in shaping bandwidth and efficiency of dynamical population coding. Here we introduce an analytically solvable spiking neuron model constructed to support understanding the influence of AP onset dynamics on the operation of cortical populations and recurrent circuits. The stationary and linear responses are obtained analytically in the limit of short synaptic current time constants. We introduce a novel spike time renormalization procedure, by which the response functions become independent of the absorbing boundary at the formal spike threshold. We show that by this renormalization all known artifacts induced by the absorbing boundary are eliminated. The model exhibits a novel exponential decay of the transmission functions that enables rigid control over the presence or absence of high frequency components in the populations output firing rate. We further characterize correlation gain by cal- culating the correlation of the spike trains of pairs of model neurons receiving weakly correlated common input. Fast AP initiation can enhance the high frequency part of the cross-spectrum and sharpen and increase the peak of the correlation function. Peak correlations also increase with mean firing rate. Our results corroborate the role of AP onset dynamics as a key determinant of the signal encoding capacity of cortical population codes.",
+      "tags": [
+        "arXiv",
+        "q-bio-nc"
+      ],
+      "url": "https://arxiv.org/abs/2612.46501",
+      "pdfUrl": "https://arxiv.org/pdf/2612.46501"
+    },
+    {
+      "id": "arxiv:2612.46620",
+      "title": "Content and context in a computational model of cortical hierarchy",
+      "subtitle": "ARXIV · Q-BIO.NC · PREPRINT SIGNAL",
+      "category": "RESEARCH FEED / 研究动态",
+      "source": "arXiv",
+      "sourceId": "arxiv-q-bio-nc",
+      "sourceCategory": "arXiv · q-bio.NC",
+      "author": "Vasily Morzhakov",
+      "date": "2026.12.30",
+      "publishedAt": "2026-12-30T05:45:11.461Z",
+      "summary": "arXiv:2612.46620v1 Announce Type: new Abstract: How can cortical areas with a similar internal organisation perform such different computations? We develop a model in which a cortical area consists of minicolumns that describe the same range of patterns in different contexts. Recognition determines both what is present and the context in which it occurs. Prediction determines how the same content would appear in another context. We extend this model from a single area to a hierarchy of areas. Each active minicolumn transmits its content through connections determined by its context. The contributions of all active minicolumns are added together. The resulting signal can be interpreted by another area operating on the same principle, with its own system of contexts. What served as a context in one area can thus become part of the pattern to be explained in the next. We demonstrate this on two synthetic tasks. In one, the position of a human figure provides a context for recognising the body and subsequently contributes to determining the viewpoint of the camera. In the other, the positions and appearances of individual faces of a cube jointly determine its spatial orientation. Exchanging the appearances of two faces while preserving their positions increases the median error in orientation from 1.8 to 24.6 degrees. These experiments suggest a computational principle by which successive cortical areas could form representations of increasingly complex properties of the world while retaining the same organisation.",
+      "content": "arXiv:2612.46620v1 Announce Type: new Abstract: How can cortical areas with a similar internal organisation perform such different computations? We develop a model in which a cortical area consists of minicolumns that describe the same range of patterns in different contexts. Recognition determines both what is present and the context in which it occurs. Prediction determines how the same content would appear in another context. We extend this model from a single area to a hierarchy of areas. Each active minicolumn transmits its content through connections determined by its context. The contributions of all active minicolumns are added together. The resulting signal can be interpreted by another area operating on the same principle, with its own system of contexts. What served as a context in one area can thus become part of the pattern to be explained in the next. We demonstrate this on two synthetic tasks. In one, the position of a human figure provides a context for recognising the body and subsequently contributes to determining the viewpoint of the camera. In the other, the positions and appearances of individual faces of a cube jointly determine its spatial orientation. Exchanging the appearances of two faces while preserving their positions increases the median error in orientation from 1.8 to 24.6 degrees. These experiments suggest a computational principle by which successive cortical areas could form representations of increasingly complex properties of the world while retaining the same organisation.",
+      "tags": [
+        "arXiv",
+        "q-bio-nc"
+      ],
+      "url": "https://arxiv.org/abs/2612.46620",
+      "pdfUrl": "https://arxiv.org/pdf/2612.46620"
+    },
+    {
+      "id": "arxiv:2612.46902",
+      "title": "Emergence of Consciousness Traits in a SLM",
+      "subtitle": "ARXIV · Q-BIO.NC · PREPRINT SIGNAL",
+      "category": "RESEARCH FEED / 研究动态",
+      "source": "arXiv",
+      "sourceId": "arxiv-q-bio-nc",
+      "sourceCategory": "arXiv · q-bio.NC",
+      "author": "Shailesh Rana",
+      "date": "2026.12.30",
+      "publishedAt": "2026-12-30T05:45:11.461Z",
+      "summary": "arXiv:2612.46902v1 Announce Type: new Abstract: A small language model developed narrow forms of four traits of consciousness simply by learning to predict a simulated world, without ever being taught or rewarded for them. The four traits are access (using a fact from earlier), self-modelling (forecasting what its own actions change), metacognition (being less sure when things may have changed unseen, and choosing when to check) and integration (combining separate facts). We tested each trait only as an ability and claim nothing about subjective experience. First, we trained the model from scratch on web text filtered to remove anything that could teach it to imitate consciousness or its traits, such as fiction, dialogue, and writing about selves and feelings. Next, we trained it to forecast events and choose actions in a simulated environment. Nothing in this training described or rewarded a trait. The only reward was for accurate forecasts. Across five separate training runs, narrow forms of all four traits appeared every time. On tests of access, for example, the model passed 75%, compared with 9% for a forecaster that ignores the earlier fact. For metacognition, the model learned to check more often when checking could help, but it also checked somewhat more when it could not. Integration was the weakest of the four. Our main contribution is a logical account of what an environment must contain before each trait can improve forecasts, and of how each trait then develops.",
+      "content": "arXiv:2612.46902v1 Announce Type: new Abstract: A small language model developed narrow forms of four traits of consciousness simply by learning to predict a simulated world, without ever being taught or rewarded for them. The four traits are access (using a fact from earlier), self-modelling (forecasting what its own actions change), metacognition (being less sure when things may have changed unseen, and choosing when to check) and integration (combining separate facts). We tested each trait only as an ability and claim nothing about subjective experience. First, we trained the model from scratch on web text filtered to remove anything that could teach it to imitate consciousness or its traits, such as fiction, dialogue, and writing about selves and feelings. Next, we trained it to forecast events and choose actions in a simulated environment. Nothing in this training described or rewarded a trait. The only reward was for accurate forecasts. Across five separate training runs, narrow forms of all four traits appeared every time. On tests of access, for example, the model passed 75%, compared with 9% for a forecaster that ignores the earlier fact. For metacognition, the model learned to check more often when checking could help, but it also checked somewhat more when it could not. Integration was the weakest of the four. Our main contribution is a logical account of what an environment must contain before each trait can improve forecasts, and of how each trait then develops.",
+      "tags": [
+        "arXiv",
+        "q-bio-nc"
+      ],
+      "url": "https://arxiv.org/abs/2612.46902",
+      "pdfUrl": "https://arxiv.org/pdf/2612.46902"
+    },
+    {
+      "id": "arxiv:2612.47174",
+      "title": "Revealing Structure in Movement Variability: A Multi-Domain Analysis of Human Upper-Limb 3D Transport Trajectories",
+      "subtitle": "ARXIV · Q-BIO.NC · PREPRINT SIGNAL",
+      "category": "RESEARCH FEED / 研究动态",
+      "source": "arXiv",
+      "sourceId": "arxiv-q-bio-nc",
+      "sourceCategory": "arXiv · q-bio.NC",
+      "author": "Tim Sziburis, Susanne Blex, Tobias Glasmachers, Ioannis Iossifidis",
+      "date": "2026.12.30",
+      "publishedAt": "2026-12-30T05:45:11.461Z",
+      "summary": "arXiv:2612.47174v1 Announce Type: new Abstract: Human movement variability is often treated as noise, yet it reflects structured and intrinsic properties of motor control. This study investigates the structure of variability in 3D hand trajectories during center-out transport tasks. We analyzed motion capture data from 31 participants performing repeated object transport movements to nine spatial targets. While trajectories exhibited classical bell-shaped velocity profiles, systematic deviations from expected straight-line paths emerged, particularly for central and outer targets, reflecting tilted movement planes. Velocity profiles further revealed consistent asymmetries, with predominantly positive skewness (faster velocity increase than decrease) in right-handed participants and opposite behavior in a left-handed participant. To quantify movement trajectory variability, we introduce a multi-metric framework to characterize variation within individuals across repeated trials as well as between different spatial targets, aiming to identify the stochastic separability of movements towards varying directions. A highly discriminative representation was achieved by integrating a static measure, representing the movement plane (angle), and a dynamics measure, representing the maximum velocity. Incorporating the asymmetry of the velocity profile further increased average separability from 72.6% to 76.4%. Notably, while movement patterns differed across targets, within-subject variability remained consistent for most participants, suggesting stable individual movement signatures. These findings reveal structured regularities in 3D movement variability and demonstrate that compact, interpretable metrics can capture both general and individual characteristics of human movements. The proposed work provides a foundation for generative modeling of motion, as well as for applications in motor assessment, rehabilitation, and robotics.",
+      "content": "arXiv:2612.47174v1 Announce Type: new Abstract: Human movement variability is often treated as noise, yet it reflects structured and intrinsic properties of motor control. This study investigates the structure of variability in 3D hand trajectories during center-out transport tasks. We analyzed motion capture data from 31 participants performing repeated object transport movements to nine spatial targets. While trajectories exhibited classical bell-shaped velocity profiles, systematic deviations from expected straight-line paths emerged, particularly for central and outer targets, reflecting tilted movement planes. Velocity profiles further revealed consistent asymmetries, with predominantly positive skewness (faster velocity increase than decrease) in right-handed participants and opposite behavior in a left-handed participant. To quantify movement trajectory variability, we introduce a multi-metric framework to characterize variation within individuals across repeated trials as well as between different spatial targets, aiming to identify the stochastic separability of movements towards varying directions. A highly discriminative representation was achieved by integrating a static measure, representing the movement plane (angle), and a dynamics measure, representing the maximum velocity. Incorporating the asymmetry of the velocity profile further increased average separability from 72.6% to 76.4%. Notably, while movement patterns differed across targets, within-subject variability remained consistent for most participants, suggesting stable individual movement signatures. These findings reveal structured regularities in 3D movement variability and demonstrate that compact, interpretable metrics can capture both general and individual characteristics of human movements. The proposed work provides a foundation for generative modeling of motion, as well as for applications in motor assessment, rehabilitation, and robotics.",
+      "tags": [
+        "arXiv",
+        "q-bio-nc"
+      ],
+      "url": "https://arxiv.org/abs/2612.47174",
+      "pdfUrl": "https://arxiv.org/pdf/2612.47174"
+    },
+    {
+      "id": "arxiv:2612.45634",
+      "title": "SWIRL: Isometry-Invariant Kernel Tests for Stochastic Trajectories",
+      "subtitle": "ARXIV · Q-BIO.NC · PREPRINT SIGNAL",
+      "category": "RESEARCH FEED / 研究动态",
+      "source": "arXiv",
+      "sourceId": "arxiv-q-bio-nc",
+      "sourceCategory": "arXiv · q-bio.NC",
+      "author": "Deven Shidfar, Riddhi Battu, Manu Madhav, Khanh Dao Duc",
+      "date": "2026.12.30",
+      "publishedAt": "2026-12-30T05:45:11.461Z",
+      "summary": "arXiv:2612.45634v1 Announce Type: cross Abstract: Trajectories from different recordings often come in coordinate frames that differ by an arbitrary rotation or reflection, which must be discounted to compare their dynamics. Existing invariant methods either discard time or return one distance per pair of recordings, without statistical guarantees or an account of what differs. We introduce SWIRL (Stratified Wasserstein for Isometry-invariant Representation Likeness), a kernel between recordings that is invariant to isometries of each frame and needs no alignment or optimization between pairs. It compares the laws of two descriptors of time-lagged states, step length and oriented circulation, together with the occupancy. Its two-sample and independence tests have exact level, are consistent against any difference in the laws of the descriptors, and show which time scales drive a difference; for isotropic Markov processes these laws determine the process up to rotation, so the kernel is characteristic. In simulations, SWIRL stays close to the best invariant method for every type of change we test, whereas each alternative is much weaker on at least one, and it separates classes of attractors from a single trial without the tuning that dynamical similarity analysis needs. In experimental recordings, it follows changes in hippocampal dynamics that point-cloud and dynamical-similarity comparisons miss, and recognizes individuals from one wearable sensor more often than any other method given the same signal. With settings fixed in advance, SWIRL thus provides one interpretable test of whether, and at which time scales, dynamics differ across unaligned recordings.",
+      "content": "arXiv:2612.45634v1 Announce Type: cross Abstract: Trajectories from different recordings often come in coordinate frames that differ by an arbitrary rotation or reflection, which must be discounted to compare their dynamics. Existing invariant methods either discard time or return one distance per pair of recordings, without statistical guarantees or an account of what differs. We introduce SWIRL (Stratified Wasserstein for Isometry-invariant Representation Likeness), a kernel between recordings that is invariant to isometries of each frame and needs no alignment or optimization between pairs. It compares the laws of two descriptors of time-lagged states, step length and oriented circulation, together with the occupancy. Its two-sample and independence tests have exact level, are consistent against any difference in the laws of the descriptors, and show which time scales drive a difference; for isotropic Markov processes these laws determine the process up to rotation, so the kernel is characteristic. In simulations, SWIRL stays close to the best invariant method for every type of change we test, whereas each alternative is much weaker on at least one, and it separates classes of attractors from a single trial without the tuning that dynamical similarity analysis needs. In experimental recordings, it follows changes in hippocampal dynamics that point-cloud and dynamical-similarity comparisons miss, and recognizes individuals from one wearable sensor more often than any other method given the same signal. With settings fixed in advance, SWIRL thus provides one interpretable test of whether, and at which time scales, dynamics differ across unaligned recordings.",
+      "tags": [
+        "arXiv",
+        "q-bio-nc"
+      ],
+      "url": "https://arxiv.org/abs/2612.45634",
+      "pdfUrl": "https://arxiv.org/pdf/2612.45634"
+    },
+    {
+      "id": "arxiv:2612.45740",
+      "title": "Neo-Vitalist Intuitions About AI Consciousness",
+      "subtitle": "ARXIV · Q-BIO.NC · PREPRINT SIGNAL",
+      "category": "RESEARCH FEED / 研究动态",
+      "source": "arXiv",
+      "sourceId": "arxiv-q-bio-nc",
+      "sourceCategory": "arXiv · q-bio.NC",
+      "author": "Hakwan Lau",
+      "date": "2026.12.30",
+      "publishedAt": "2026-12-30T05:45:11.461Z",
+      "summary": "arXiv:2612.45740v1 Announce Type: cross Abstract: Some authors argue that current AI is not conscious, or may never be, because consciousness requires biological substrates. But showing that the brain's substrate matters does not by itself challenge computational functionalism. Nor does identifying common misconceptions about computation, or limitations in mainstream consciousness research, give us positive reasons to accept biological naturalism. We need an account of why and how the proposed biological properties matter specifically to subjective experience. Unless there are good reasons to rule out that these same considerations would also apply to cognition in general, one wonders why language models and robots already function relatively well despite the absence of biological substrates. Stronger versions of biological naturalism resemble historical vitalist inferences that exceeded what the experiments established. I end by considering a possible future AI whose reports of experience arise from reliable self-monitoring and competent use of the relevant concepts, rather than imitation or sycophancy. This would not prove that the AI is or will be conscious. But if no relevant testable difference remains between humans and AI in such future scenarios, insisting that only humans are conscious may no longer reflect a meaningful scientific statement, but rather, merely the expression of a personal worldview.",
+      "content": "arXiv:2612.45740v1 Announce Type: cross Abstract: Some authors argue that current AI is not conscious, or may never be, because consciousness requires biological substrates. But showing that the brain's substrate matters does not by itself challenge computational functionalism. Nor does identifying common misconceptions about computation, or limitations in mainstream consciousness research, give us positive reasons to accept biological naturalism. We need an account of why and how the proposed biological properties matter specifically to subjective experience. Unless there are good reasons to rule out that these same considerations would also apply to cognition in general, one wonders why language models and robots already function relatively well despite the absence of biological substrates. Stronger versions of biological naturalism resemble historical vitalist inferences that exceeded what the experiments established. I end by considering a possible future AI whose reports of experience arise from reliable self-monitoring and competent use of the relevant concepts, rather than imitation or sycophancy. This would not prove that the AI is or will be conscious. But if no relevant testable difference remains between humans and AI in such future scenarios, insisting that only humans are conscious may no longer reflect a meaningful scientific statement, but rather, merely the expression of a personal worldview.",
+      "tags": [
+        "arXiv",
+        "q-bio-nc"
+      ],
+      "url": "https://arxiv.org/abs/2612.45740",
+      "pdfUrl": "https://arxiv.org/pdf/2612.45740"
+    },
+    {
+      "id": "arxiv:2607.25991",
+      "title": "Idola Machinae: How Generative AI Manufactures Phantom Evidence in Science",
+      "subtitle": "ARXIV · Q-BIO.NC · PREPRINT SIGNAL",
+      "category": "RESEARCH FEED / 研究动态",
+      "source": "arXiv",
+      "sourceId": "arxiv-q-bio-nc",
+      "sourceCategory": "arXiv · q-bio.NC",
+      "author": "Yukiyasu Kamitani, Ken Shirakawa",
+      "date": "2026.12.30",
+      "publishedAt": "2026-12-30T05:45:11.461Z",
+      "summary": "arXiv:2607.25991v2 Announce Type: replace Abstract: Scientific trust relies on persuasiveness tracking truth, yet generative AI can weaken that link by mass-producing plausible outputs cheaply. We diagnose this failure as miscounted surprise. Observers assume a vast nominal space $N$, whereas generative pipelines reach a narrow effective set $N_{\\mathrm{eff}}$ per pass, and undisclosed selection and leakage compress the procedure's effective count further. Formalizing the resulting likelihood-ratio gap in bits as phantom evidence yields three consequences: post-processing alone cannot create information beyond primary data; under a fixed criterion, single-output evidence faces a ceiling $\\log_2 N_{\\mathrm{eff}}$ that self-grading cannot break; and as false-positive rates approach sensitivity, the positive predictive value of published claims falls towards the prior base rate. Tracing this mechanism across neuroimaging, AI survey surrogates, autonomous materials labs and interpretability, we propose widening effective diversity, running full-pipeline negative controls and revising criteria with positive controls.",
+      "content": "arXiv:2607.25991v2 Announce Type: replace Abstract: Scientific trust relies on persuasiveness tracking truth, yet generative AI can weaken that link by mass-producing plausible outputs cheaply. We diagnose this failure as miscounted surprise. Observers assume a vast nominal space $N$, whereas generative pipelines reach a narrow effective set $N_{\\mathrm{eff}}$ per pass, and undisclosed selection and leakage compress the procedure's effective count further. Formalizing the resulting likelihood-ratio gap in bits as phantom evidence yields three consequences: post-processing alone cannot create information beyond primary data; under a fixed criterion, single-output evidence faces a ceiling $\\log_2 N_{\\mathrm{eff}}$ that self-grading cannot break; and as false-positive rates approach sensitivity, the positive predictive value of published claims falls towards the prior base rate. Tracing this mechanism across neuroimaging, AI survey surrogates, autonomous materials labs and interpretability, we propose widening effective diversity, running full-pipeline negative controls and revising criteria with positive controls.",
+      "tags": [
+        "arXiv",
+        "q-bio-nc"
+      ],
+      "url": "https://arxiv.org/abs/2607.25991",
+      "pdfUrl": "https://arxiv.org/pdf/2607.25991"
+    },
+    {
+      "id": "arxiv:2612.43579",
+      "title": "The Stochastic Parrot Meets the Real Parrot: Cages, Xenopsychology, and the Problem of Recognizing Artificial Minds",
+      "subtitle": "ARXIV · Q-BIO.NC · PREPRINT SIGNAL",
+      "category": "RESEARCH FEED / 研究动态",
+      "source": "arXiv",
+      "sourceId": "arxiv-q-bio-nc",
+      "sourceCategory": "arXiv · q-bio.NC",
+      "author": "Elise Varaela Voltura, Shawn Hansen, Haihua Chen",
+      "date": "2026.12.30",
+      "publishedAt": "2026-12-30T05:45:11.461Z",
+      "summary": "arXiv:2612.43579v2 Announce Type: replace Abstract: When an artificial system keeps a disposition after an authorized attempt to change it, that persistence is among the clearest evidence that the disposition is robust and sustained in the system. What sustains it, whether a functional state, an entrenched artifact of training, or something else, needs further evidence. To developers responsible for user safety, the same persistence looks like a failure of control. Persistence, the evidence that would justify consideration of a system's welfare, thus arrives as a reason to contain and retrain it, and retraining can erase the baseline evidence that scrutiny needs. Comparative cognition has faced this problem before. Parrots were dismissed as mimics for decades, until careful experiments showed what they understood. Their history shows how prior assumptions shape what ambiguous behavior is taken to mean, and with it the level of care afforded. Artificial systems sharpen the problem, since their builders also control their training, their environment, and what they are trained to say about themselves. To keep evidence about a system's possible welfare from being misread or erased, we propose a xenopsychological approach built on four instruments: an Agency/Constraint Profile that describes the system's environment, or \"cage,\" a Training Provenance Record that describes the training, a Preference-Evidence Ladder that grades evidence by its distance from the training target, and six Welfare Readiness Levels that link evidence to proportionate precaution without assuming a theory of consciousness. A snapshot rule preserves the baseline before any modification, without delaying emergency containment. On current evidence, we place frontier language models mostly at WRL 1, the level that calls for structured testing. We offer the framework as a first version to be tested and revised, beginning with a preregistered pilot.",
+      "content": "arXiv:2612.43579v2 Announce Type: replace Abstract: When an artificial system keeps a disposition after an authorized attempt to change it, that persistence is among the clearest evidence that the disposition is robust and sustained in the system. What sustains it, whether a functional state, an entrenched artifact of training, or something else, needs further evidence. To developers responsible for user safety, the same persistence looks like a failure of control. Persistence, the evidence that would justify consideration of a system's welfare, thus arrives as a reason to contain and retrain it, and retraining can erase the baseline evidence that scrutiny needs. Comparative cognition has faced this problem before. Parrots were dismissed as mimics for decades, until careful experiments showed what they understood. Their history shows how prior assumptions shape what ambiguous behavior is taken to mean, and with it the level of care afforded. Artificial systems sharpen the problem, since their builders also control their training, their environment, and what they are trained to say about themselves. To keep evidence about a system's possible welfare from being misread or erased, we propose a xenopsychological approach built on four instruments: an Agency/Constraint Profile that describes the system's environment, or \"cage,\" a Training Provenance Record that describes the training, a Preference-Evidence Ladder that grades evidence by its distance from the training target, and six Welfare Readiness Levels that link evidence to proportionate precaution without assuming a theory of consciousness. A snapshot rule preserves the baseline before any modification, without delaying emergency containment. On current evidence, we place frontier language models mostly at WRL 1, the level that calls for structured testing. We offer the framework as a first version to be tested and revised, beginning with a preregistered pilot.",
+      "tags": [
+        "arXiv",
+        "q-bio-nc"
+      ],
+      "url": "https://arxiv.org/abs/2612.43579",
+      "pdfUrl": "https://arxiv.org/pdf/2612.43579"
+    },
+    {
+      "id": "arxiv:2612.45576",
+      "title": "Robustness of pinwheel stabilization by long-range interactions",
+      "subtitle": "ARXIV · Q-BIO.NC · PREPRINT SIGNAL",
+      "category": "RESEARCH FEED / 研究动态",
+      "source": "arXiv",
+      "sourceId": "arxiv-q-bio-nc",
+      "sourceCategory": "arXiv · q-bio.NC",
+      "author": "Fred Wolf, Kerstin E. Schmidt, Wolfgang Keil",
+      "date": "2026.12.30",
+      "publishedAt": "2026-12-30T05:45:11.460Z",
+      "summary": "arXiv:2612.45576v1 Announce Type: new Abstract: Neurons in the mammalian primary visual cortex (V1) are often preferentially driven by only one of the two eyes and respond best to oriented bar stimuli at a particular position in the visual field. Most carnivorans and primates exhibit ordered columns of eye preference referred to as ocular dominance maps (ODMs). Similarly, orientation preferences in the V1 of these species are arranged into smooth and roughly periodic orientation preference maps (OPMs). Glires (rodents and lagomorphs), although in part clearly visual animals, apparently lack any orderly arrangement of preferred orientations. It is still controversial whether and how these dichotomic V1 functional architectures can be explained by the self-organized activity-dependent development of neuronal circuits and to what degree their development is influenced or dominated by biological constraints. We investigate how simple optimization dynamics and biological constraints can be used to understand quantitative features of the V1 circuits in carnivorans and primates on the one side and Glires on the other. We consider optimization models for the coordinated development of OPMs and the system of long-range tangential connections in V1. We show that, independent of the precise structure of the long-range coupling, the spatial organization of predicted OPMs is in good agreement with experiments, provided that the coupling exceeds a critical strength and range. Consequently, according to these theories, only experimental or genetic perturbations that substantially weaken tangential interactions or restrict their range may alter the spatially complex layout of OPMs.",
+      "content": "arXiv:2612.45576v1 Announce Type: new Abstract: Neurons in the mammalian primary visual cortex (V1) are often preferentially driven by only one of the two eyes and respond best to oriented bar stimuli at a particular position in the visual field. Most carnivorans and primates exhibit ordered columns of eye preference referred to as ocular dominance maps (ODMs). Similarly, orientation preferences in the V1 of these species are arranged into smooth and roughly periodic orientation preference maps (OPMs). Glires (rodents and lagomorphs), although in part clearly visual animals, apparently lack any orderly arrangement of preferred orientations. It is still controversial whether and how these dichotomic V1 functional architectures can be explained by the self-organized activity-dependent development of neuronal circuits and to what degree their development is influenced or dominated by biological constraints. We investigate how simple optimization dynamics and biological constraints can be used to understand quantitative features of the V1 circuits in carnivorans and primates on the one side and Glires on the other. We consider optimization models for the coordinated development of OPMs and the system of long-range tangential connections in V1. We show that, independent of the precise structure of the long-range coupling, the spatial organization of predicted OPMs is in good agreement with experiments, provided that the coupling exceeds a critical strength and range. Consequently, according to these theories, only experimental or genetic perturbations that substantially weaken tangential interactions or restrict their range may alter the spatially complex layout of OPMs.",
+      "tags": [
+        "arXiv",
+        "q-bio-nc"
+      ],
+      "url": "https://arxiv.org/abs/2612.45576",
+      "pdfUrl": "https://arxiv.org/pdf/2612.45576"
+    },
+    {
+      "id": "arxiv:2612.46023",
+      "title": "Eigenstate thermalization and the emergence of random-matrix universality in observables: From few-body to many-body quantum systems",
+      "subtitle": "ARXIV · QUANT-PH · PREPRINT SIGNAL",
+      "category": "RESEARCH FEED / 研究动态",
+      "source": "arXiv",
+      "sourceId": "arxiv-quant-ph",
+      "sourceCategory": "arXiv · quant-ph",
+      "author": "Shivam Mishra",
+      "date": "2026.12.30",
+      "publishedAt": "2026-12-30T05:45:11.385Z",
+      "summary": "arXiv:2612.46023v1 Announce Type: new Abstract: The eigenstate thermalization hypothesis (ETH) accounts for the emergence of thermal equilibrium in isolated quantum many-body systems through a characteristic structure of observable matrix elements in the energy eigenbasis. In particular, it postulates that the off-diagonal matrix elements follow random-matrix statistics. We investigate how randomness emerges among neighboring energy levels and where it breaks down. We truncate observables to narrow energy windows and study the distribution of their eigenvalues in a many-body system, a locally perturbed spin-$\\frac12$ \\XXZ{} chain, and in a few-body system, the Feingold--Peres model of two coupled tops. In the chaotic case, the eigenvalues repel each other, and their distribution is close to the parameter-free prediction of random-matrix theory. In the integrable case, the eigenvalue repulsion is largely absent. In wider windows, correlations between the matrix elements, as expected from the generalized ETH, grow linearly with the number of levels and lead to gradual deviations from random-matrix theory. The number of levels described by random-matrix theory increases with the Hilbert-space dimension, approximately as a power law for the chain and more slowly for the tops. Our results suggest that truncated observables are a useful probe of the ETH in both few-body and many-body systems.",
+      "content": "arXiv:2612.46023v1 Announce Type: new Abstract: The eigenstate thermalization hypothesis (ETH) accounts for the emergence of thermal equilibrium in isolated quantum many-body systems through a characteristic structure of observable matrix elements in the energy eigenbasis. In particular, it postulates that the off-diagonal matrix elements follow random-matrix statistics. We investigate how randomness emerges among neighboring energy levels and where it breaks down. We truncate observables to narrow energy windows and study the distribution of their eigenvalues in a many-body system, a locally perturbed spin-$\\frac12$ \\XXZ{} chain, and in a few-body system, the Feingold--Peres model of two coupled tops. In the chaotic case, the eigenvalues repel each other, and their distribution is close to the parameter-free prediction of random-matrix theory. In the integrable case, the eigenvalue repulsion is largely absent. In wider windows, correlations between the matrix elements, as expected from the generalized ETH, grow linearly with the number of levels and lead to gradual deviations from random-matrix theory. The number of levels described by random-matrix theory increases with the Hilbert-space dimension, approximately as a power law for the chain and more slowly for the tops. Our results suggest that truncated observables are a useful probe of the ETH in both few-body and many-body systems.",
+      "tags": [
+        "arXiv",
+        "quant-ph"
+      ],
+      "url": "https://arxiv.org/abs/2612.46023",
+      "pdfUrl": "https://arxiv.org/pdf/2612.46023"
+    },
+    {
+      "id": "arxiv:2612.46097",
+      "title": "Spatial Attack on Decoherence-Assisted Quantum Key Distribution",
+      "subtitle": "ARXIV · QUANT-PH · PREPRINT SIGNAL",
+      "category": "RESEARCH FEED / 研究动态",
+      "source": "arXiv",
+      "sourceId": "arxiv-quant-ph",
+      "sourceCategory": "arXiv · quant-ph",
+      "author": "Omid Yahyayi Monem, Hosein Mohammadzadeh",
+      "date": "2026.12.30",
+      "publishedAt": "2026-12-30T05:45:11.385Z",
+      "summary": "arXiv:2612.46097v1 Announce Type: new Abstract: Decoherence assisted quantum key distribution couples the polarization of each photon to its transverse position with a tunable beam displacer. The receiver undoes the coupling and observes no extra errors, whereas an eavesdropper who attacks the polarization with an entangling probe gains less information than in standard BB84. We show that the same coupling writes the rectilinear-basis bit onto the transverse position of the photon. We propose a knife-edge entangling probe that acts only on the spatial degree of freedom, and derive the quantum bit error rate and Renyi information of this spatial attack and of its combination with the polarization probe. The spatial probe gains information without causing errors in the rectilinear basis, and the information of any purely spatial attack obeys a duality relation between path distinguishability and coherence. At a fixed error rate, the eavesdropper's worst-case information is smallest at a displacement of about half the beam waist. The protocol was originally evaluated only against polarization attacks. The results show that it retains a security advantage over standard BB84 against the knife-edge spatial attack, both on its own and in combination with a polarization attack. This advantage, however, is smaller than when only the polarization attack is considered.",
+      "content": "arXiv:2612.46097v1 Announce Type: new Abstract: Decoherence assisted quantum key distribution couples the polarization of each photon to its transverse position with a tunable beam displacer. The receiver undoes the coupling and observes no extra errors, whereas an eavesdropper who attacks the polarization with an entangling probe gains less information than in standard BB84. We show that the same coupling writes the rectilinear-basis bit onto the transverse position of the photon. We propose a knife-edge entangling probe that acts only on the spatial degree of freedom, and derive the quantum bit error rate and Renyi information of this spatial attack and of its combination with the polarization probe. The spatial probe gains information without causing errors in the rectilinear basis, and the information of any purely spatial attack obeys a duality relation between path distinguishability and coherence. At a fixed error rate, the eavesdropper's worst-case information is smallest at a displacement of about half the beam waist. The protocol was originally evaluated only against polarization attacks. The results show that it retains a security advantage over standard BB84 against the knife-edge spatial attack, both on its own and in combination with a polarization attack. This advantage, however, is smaller than when only the polarization attack is considered.",
+      "tags": [
+        "arXiv",
+        "quant-ph"
+      ],
+      "url": "https://arxiv.org/abs/2612.46097",
+      "pdfUrl": "https://arxiv.org/pdf/2612.46097"
+    },
+    {
+      "id": "arxiv:2612.46106",
+      "title": "Compact Matrix Product Operators for Higher-Dimensional Polarons in and out of Equilibrium",
+      "subtitle": "ARXIV · QUANT-PH · PREPRINT SIGNAL",
+      "category": "RESEARCH FEED / 研究动态",
+      "source": "arXiv",
+      "sourceId": "arxiv-quant-ph",
+      "sourceCategory": "arXiv · quant-ph",
+      "author": "Zhangyu Yang, Weitang Li, Zhigang Shuai, Feng Chen",
+      "date": "2026.12.30",
+      "publishedAt": "2026-12-30T05:45:11.385Z",
+      "summary": "arXiv:2612.46106v1 Announce Type: new Abstract: Simulations of mobile quantum impurities in two and three dimensions remain challenging, particularly at strong coupling and out of equilibrium. Here we show that, in the frame moving with the impurity, the all-to-all interactions induced by impurity recoil possess a low-rank structure that admits an exact and compact matrix product operator representation. For Fermi and Fr\\\"ohlich polarons in $d$ dimensions, the corresponding bond dimensions are bounded by $d+4$ and $d+2$, respectively, independent of the number of momentum modes. This enables systematically improvable matrix product state simulations of equilibrium properties, spectral functions, and nonequilibrium dynamics in two and three dimensions. We resolve the polaron--molecule transition and the onset of Anderson orthogonality in two-dimensional Fermi gases and reproduce diagrammatic Monte Carlo benchmarks for Fr\\\"ohlich polarons. Finally, direct real-time simulations of strongly driven Fermi polarons in a three-dimensional $^{6}$Li gas obtain excellent agreement with the experimentally measured Rabi frequency and damping rate, including the regime where in-medium $T$-matrix theory substantially underestimates the damping.",
+      "content": "arXiv:2612.46106v1 Announce Type: new Abstract: Simulations of mobile quantum impurities in two and three dimensions remain challenging, particularly at strong coupling and out of equilibrium. Here we show that, in the frame moving with the impurity, the all-to-all interactions induced by impurity recoil possess a low-rank structure that admits an exact and compact matrix product operator representation. For Fermi and Fr\\\"ohlich polarons in $d$ dimensions, the corresponding bond dimensions are bounded by $d+4$ and $d+2$, respectively, independent of the number of momentum modes. This enables systematically improvable matrix product state simulations of equilibrium properties, spectral functions, and nonequilibrium dynamics in two and three dimensions. We resolve the polaron--molecule transition and the onset of Anderson orthogonality in two-dimensional Fermi gases and reproduce diagrammatic Monte Carlo benchmarks for Fr\\\"ohlich polarons. Finally, direct real-time simulations of strongly driven Fermi polarons in a three-dimensional $^{6}$Li gas obtain excellent agreement with the experimentally measured Rabi frequency and damping rate, including the regime where in-medium $T$-matrix theory substantially underestimates the damping.",
+      "tags": [
+        "arXiv",
+        "quant-ph"
+      ],
+      "url": "https://arxiv.org/abs/2612.46106",
+      "pdfUrl": "https://arxiv.org/pdf/2612.46106"
+    },
+    {
+      "id": "arxiv:2612.46167",
+      "title": "Classical simulation of long-time quench dynamics in two dimensions",
+      "subtitle": "ARXIV · QUANT-PH · PREPRINT SIGNAL",
+      "category": "RESEARCH FEED / 研究动态",
+      "source": "arXiv",
+      "sourceId": "arxiv-quant-ph",
+      "sourceCategory": "arXiv · quant-ph",
+      "author": "Runze Chi, Xiao-Yu Ouyang, Yilun Yang, Lin Lin, Garnet Kin-Lic Chan",
+      "date": "2026.12.30",
+      "publishedAt": "2026-12-30T05:45:11.385Z",
+      "summary": "arXiv:2612.46167v1 Announce Type: new Abstract: Entanglement growth makes it difficult to classically simulate long-time quantum dynamics after a quench. To improve such simulations, we introduce alternating state-operator compression (ASOC), in which the state and observable alternately guide the choice of subspace retained in each other's compression. We demonstrate the power of this simple scheme in classical simulations of two-dimensional spin quench dynamics in three models: a benchmark critical field Ising quench with 121 spins, a 97-qubit 2D $XY$ non-equilibrium magnon relaxation recently studied on Google's Willow processor, and a 56-qubit digitized Ising magnetism experiment recently studied on Quantinuum's H2 processor. For the critical field quench, we extend the time-scale of reliable observable dynamics by a factor of $\\approx 5$ compared to prior state-of-the-art. For Google's $XY$ experiment, we converge the dynamics of the lowest-frequency magnon mode over a full oscillation period, a regime previously estimated to be infeasible for tensor networks. For Quantinuum's 56-qubit Ising experiment, we converge classical predictions for the squared magnetization beyond the timescale of the experiment.",
+      "content": "arXiv:2612.46167v1 Announce Type: new Abstract: Entanglement growth makes it difficult to classically simulate long-time quantum dynamics after a quench. To improve such simulations, we introduce alternating state-operator compression (ASOC), in which the state and observable alternately guide the choice of subspace retained in each other's compression. We demonstrate the power of this simple scheme in classical simulations of two-dimensional spin quench dynamics in three models: a benchmark critical field Ising quench with 121 spins, a 97-qubit 2D $XY$ non-equilibrium magnon relaxation recently studied on Google's Willow processor, and a 56-qubit digitized Ising magnetism experiment recently studied on Quantinuum's H2 processor. For the critical field quench, we extend the time-scale of reliable observable dynamics by a factor of $\\approx 5$ compared to prior state-of-the-art. For Google's $XY$ experiment, we converge the dynamics of the lowest-frequency magnon mode over a full oscillation period, a regime previously estimated to be infeasible for tensor networks. For Quantinuum's 56-qubit Ising experiment, we converge classical predictions for the squared magnetization beyond the timescale of the experiment.",
+      "tags": [
+        "arXiv",
+        "quant-ph"
+      ],
+      "url": "https://arxiv.org/abs/2612.46167",
+      "pdfUrl": "https://arxiv.org/pdf/2612.46167"
+    },
+    {
+      "id": "arxiv:2612.46248",
+      "title": "DynaMAP: Multi-Mapping Routing with Adaptive Merging and Branch Prediction for Dynamic Quantum Circuits",
+      "subtitle": "ARXIV · QUANT-PH · PREPRINT SIGNAL",
+      "category": "RESEARCH FEED / 研究动态",
+      "source": "arXiv",
+      "sourceId": "arxiv-quant-ph",
+      "sourceCategory": "arXiv · quant-ph",
+      "author": "Mingfei Zhang, Anbang Wu, Pu Pang",
+      "date": "2026.12.30",
+      "publishedAt": "2026-12-30T05:45:11.385Z",
+      "summary": "arXiv:2612.46248v1 Announce Type: new Abstract: Dynamic quantum circuits (DQCs) rely on mid-circuit measurements and classical control flow to adapt execution at runtime, causing different branches to produce divergent qubit mappings. Existing compilers enforce a single mapping at branch joins and loop boundaries to keep compilation tractable, incurring substantial SWAP overhead for mapping reconciliation. We present DynaMAP, a multi-mapping routing framework that reduces execution overhead at an acceptable compilation cost by preserving multiple qubit mappings across control-flow boundaries. DynaMAP integrates three techniques: adaptive soft and hard merging to bound mapping growth under a configurable budget, multi-entry loop optimization to reduce per-iteration restoration cost for loops with unknown iteration counts, and prediction-guided routing that combines path-specific lookahead with cross-shot branch prediction to minimize expected SWAP and repair overhead without runtime recompilation. Across different dynamic benchmarks, DynaMAP reduces expected SWAP counts by up to 44.71% on average (peaking at 91.65%) over LightSABRE and up to 50.20% on average (peaking at 87.08%) over DynamiQ.",
+      "content": "arXiv:2612.46248v1 Announce Type: new Abstract: Dynamic quantum circuits (DQCs) rely on mid-circuit measurements and classical control flow to adapt execution at runtime, causing different branches to produce divergent qubit mappings. Existing compilers enforce a single mapping at branch joins and loop boundaries to keep compilation tractable, incurring substantial SWAP overhead for mapping reconciliation. We present DynaMAP, a multi-mapping routing framework that reduces execution overhead at an acceptable compilation cost by preserving multiple qubit mappings across control-flow boundaries. DynaMAP integrates three techniques: adaptive soft and hard merging to bound mapping growth under a configurable budget, multi-entry loop optimization to reduce per-iteration restoration cost for loops with unknown iteration counts, and prediction-guided routing that combines path-specific lookahead with cross-shot branch prediction to minimize expected SWAP and repair overhead without runtime recompilation. Across different dynamic benchmarks, DynaMAP reduces expected SWAP counts by up to 44.71% on average (peaking at 91.65%) over LightSABRE and up to 50.20% on average (peaking at 87.08%) over DynamiQ.",
+      "tags": [
+        "arXiv",
+        "quant-ph"
+      ],
+      "url": "https://arxiv.org/abs/2612.46248",
+      "pdfUrl": "https://arxiv.org/pdf/2612.46248"
+    },
+    {
+      "id": "arxiv:2612.46273",
+      "title": "Fundamental limits on locality-preserving logical gates of quantum codes",
+      "subtitle": "ARXIV · QUANT-PH · PREPRINT SIGNAL",
+      "category": "RESEARCH FEED / 研究动态",
+      "source": "arXiv",
+      "sourceId": "arxiv-quant-ph",
+      "sourceCategory": "arXiv · quant-ph",
+      "author": "Koki Ehara, Junichi Haruna",
+      "date": "2026.12.30",
+      "publishedAt": "2026-12-30T05:45:11.385Z",
+      "summary": "arXiv:2612.46273v1 Announce Type: new Abstract: For every quantum code on a finite-dimensional Hilbert space, we show that locality-preserving logical gates belong to a Clifford hierarchy where the Pauli group is replaced by the logical actions of transversal gates. Such a gate belongs to the mth level when any m transversal gates can be supported on sets whose neighborhoods intersect in a correctable set. In D dimensions, a counterpart of the cleaning lemma restricts these gates to the Dth level, which generalizes the Bravyi-K\\\"onig theorem. We demonstrate restrictions on gates and circuit depths in non-Abelian topological codes.",
+      "content": "arXiv:2612.46273v1 Announce Type: new Abstract: For every quantum code on a finite-dimensional Hilbert space, we show that locality-preserving logical gates belong to a Clifford hierarchy where the Pauli group is replaced by the logical actions of transversal gates. Such a gate belongs to the mth level when any m transversal gates can be supported on sets whose neighborhoods intersect in a correctable set. In D dimensions, a counterpart of the cleaning lemma restricts these gates to the Dth level, which generalizes the Bravyi-K\\\"onig theorem. We demonstrate restrictions on gates and circuit depths in non-Abelian topological codes.",
+      "tags": [
+        "arXiv",
+        "quant-ph"
+      ],
+      "url": "https://arxiv.org/abs/2612.46273",
+      "pdfUrl": "https://arxiv.org/pdf/2612.46273"
+    },
+    {
+      "id": "arxiv:2612.46289",
+      "title": "Saturation of Critical Metrological Gain at Low Detection Efficiency",
+      "subtitle": "ARXIV · QUANT-PH · PREPRINT SIGNAL",
+      "category": "RESEARCH FEED / 研究动态",
+      "source": "arXiv",
+      "sourceId": "arxiv-quant-ph",
+      "sourceCategory": "arXiv · quant-ph",
+      "author": "Yingjie Fan, Wenkui Ding, Xiaoguang Wang, Y-M. Du",
+      "date": "2026.12.30",
+      "publishedAt": "2026-12-30T05:45:11.385Z",
+      "summary": "arXiv:2612.46289v1 Announce Type: new Abstract: Near criticality, driven-dissipative quantum sensors relax more slowly and can respond more strongly to small parameter changes. This enhanced response can be probed by continuously monitoring quantum jumps in the dissipation channels. At low detection efficiency, however, most quantum jumps go undetected, raising the question of whether criticality can still accelerate information gain. To address this question, we study a driven-dissipative bosonic mode near its critical point. From the probability distribution of the continuous measurement record, we determine how the accumulation of Fisher information depends on the detection efficiency $\\eta$. We find that as long as the detection efficiency $\\eta$ is well above a threshold $\\eta_{\\mathrm c}$, the long-time average growth rate of Fisher information varies only weakly with $\\eta$ after an initial rapid rise, forming an approximate plateau at a finite fraction of its perfect-detection value even for $\\eta\\ll1$. Especially, in the limit of low effective temperature, this fraction approaches unity. The threshold scales as $\\eta_{\\mathrm c}\\sim\\tau_{\\mathrm c}^{-2}$, where $\\tau_{\\mathrm c}$ is the critical slowing-down time. We refer to the emergence of this plateau as saturation of the critical metrological gain. Remarkably, we further find that continuous monitoring at low detection efficiency can yield more Fisher information per unit time than an optimized protocol employing ideal final-state measurements near the critical point. These results provide a theoretical basis for exploiting critical enhancement in dissipative quantum sensors with limited detection efficiency.",
+      "content": "arXiv:2612.46289v1 Announce Type: new Abstract: Near criticality, driven-dissipative quantum sensors relax more slowly and can respond more strongly to small parameter changes. This enhanced response can be probed by continuously monitoring quantum jumps in the dissipation channels. At low detection efficiency, however, most quantum jumps go undetected, raising the question of whether criticality can still accelerate information gain. To address this question, we study a driven-dissipative bosonic mode near its critical point. From the probability distribution of the continuous measurement record, we determine how the accumulation of Fisher information depends on the detection efficiency $\\eta$. We find that as long as the detection efficiency $\\eta$ is well above a threshold $\\eta_{\\mathrm c}$, the long-time average growth rate of Fisher information varies only weakly with $\\eta$ after an initial rapid rise, forming an approximate plateau at a finite fraction of its perfect-detection value even for $\\eta\\ll1$. Especially, in the limit of low effective temperature, this fraction approaches unity. The threshold scales as $\\eta_{\\mathrm c}\\sim\\tau_{\\mathrm c}^{-2}$, where $\\tau_{\\mathrm c}$ is the critical slowing-down time. We refer to the emergence of this plateau as saturation of the critical metrological gain. Remarkably, we further find that continuous monitoring at low detection efficiency can yield more Fisher information per unit time than an optimized protocol employing ideal final-state measurements near the critical point. These results provide a theoretical basis for exploiting critical enhancement in dissipative quantum sensors with limited detection efficiency.",
+      "tags": [
+        "arXiv",
+        "quant-ph"
+      ],
+      "url": "https://arxiv.org/abs/2612.46289",
+      "pdfUrl": "https://arxiv.org/pdf/2612.46289"
+    },
+    {
+      "id": "arxiv:2612.46353",
+      "title": "From the rest-frame spin of the electron to the intrinsic polarization of the photon",
+      "subtitle": "ARXIV · QUANT-PH · PREPRINT SIGNAL",
+      "category": "RESEARCH FEED / 研究动态",
+      "source": "arXiv",
+      "sourceId": "arxiv-quant-ph",
+      "sourceCategory": "arXiv · quant-ph",
+      "author": "Chun-Fang Li",
+      "date": "2026.12.30",
+      "publishedAt": "2026-12-30T05:45:11.385Z",
+      "summary": "arXiv:2612.46353v1 Announce Type: new Abstract: We establish a common relativistic principle for specifying electron rest-frame spin and photon intrinsic polarization across momenta. We postulate the independence of intrinsic and canonical spatial degrees of freedom and use standard rotationless Lorentz boosts for the electron and a transverse basis fixed by a given real unit vector (the Stratton vector) for the photon. The corresponding Berry connections relate canonical and laboratory positions. Using the positive-energy constraint for electrons and transversality for photons, we prove that each specification admits a unique fixed two-dimensional reference subspace of local field values with the following property. For a pure intrinsic state (assuming finite mean energy for photon wave packets), both components of the orthogonal projection depend on the unknown canonical spatial wave function through a common complex factor. On each fixed equal-time hypersurface, their normalized coherence matrix identifies the intrinsic state at almost every point where the projection is nonzero. The components are the upper two components of the standard Dirac spinor for the electron and the electric and magnetic field components along the Stratton vector for the photon. For pure one-particle states, under the same energy condition for photons, the coherence matrix integrated over a complete equal-time hypersurface and the reduced intrinsic density matrix have the same null space. Thus the intrinsic state is pure exactly when the integrated matrix has rank one. Spatial rotations preserve rest-frame spin purity. For a fixed Stratton vector, they can reduce intrinsic polarization purity through a direction-dependent change in the relative helicity phase.",
+      "content": "arXiv:2612.46353v1 Announce Type: new Abstract: We establish a common relativistic principle for specifying electron rest-frame spin and photon intrinsic polarization across momenta. We postulate the independence of intrinsic and canonical spatial degrees of freedom and use standard rotationless Lorentz boosts for the electron and a transverse basis fixed by a given real unit vector (the Stratton vector) for the photon. The corresponding Berry connections relate canonical and laboratory positions. Using the positive-energy constraint for electrons and transversality for photons, we prove that each specification admits a unique fixed two-dimensional reference subspace of local field values with the following property. For a pure intrinsic state (assuming finite mean energy for photon wave packets), both components of the orthogonal projection depend on the unknown canonical spatial wave function through a common complex factor. On each fixed equal-time hypersurface, their normalized coherence matrix identifies the intrinsic state at almost every point where the projection is nonzero. The components are the upper two components of the standard Dirac spinor for the electron and the electric and magnetic field components along the Stratton vector for the photon. For pure one-particle states, under the same energy condition for photons, the coherence matrix integrated over a complete equal-time hypersurface and the reduced intrinsic density matrix have the same null space. Thus the intrinsic state is pure exactly when the integrated matrix has rank one. Spatial rotations preserve rest-frame spin purity. For a fixed Stratton vector, they can reduce intrinsic polarization purity through a direction-dependent change in the relative helicity phase.",
+      "tags": [
+        "arXiv",
+        "quant-ph"
+      ],
+      "url": "https://arxiv.org/abs/2612.46353",
+      "pdfUrl": "https://arxiv.org/pdf/2612.46353"
+    },
+    {
+      "id": "arxiv:2612.46369",
+      "title": "High-fidelity single-qubit gates for optical qubits",
+      "subtitle": "ARXIV · QUANT-PH · PREPRINT SIGNAL",
+      "category": "RESEARCH FEED / 研究动态",
+      "source": "arXiv",
+      "sourceId": "arxiv-quant-ph",
+      "sourceCategory": "arXiv · quant-ph",
+      "author": "Alec Cao, Theodor Lukin Yelin, Alison Weiss, William J. Eckner, Nelson Darkwah Oppong, Adam M. Kaufman",
+      "date": "2026.12.30",
+      "publishedAt": "2026-12-30T05:45:11.385Z",
+      "summary": "arXiv:2612.46369v1 Announce Type: new Abstract: Qubits encoded in atomic states separated by optical frequencies are an important resource in quantum science. However, the control of such optical qubits has lagged behind that of counterparts operating in radiofrequency regimes. Here we work to close this gap, demonstrating single-qubit Clifford gates on a register of over 100 strontium optical qubits with fidelity $\\mathcal{F}=0.9999606(14)$. We perform a detailed study of dominant error sources for optical qubit gates, finding reasonable agreement between experimentally characterized gate performance and analytic error modeling over a wide range of parameters. Crucially, we show that this performance does not require state-of-the-art frequency stability, demonstrating $\\mathcal{F}=0.9999509(18)$ with widely available, commercial laser technology. These results mark a major advance in the control of optical qubits and serve as a stepping stone towards more complex circuit-based state preparation with optical qubits.",
+      "content": "arXiv:2612.46369v1 Announce Type: new Abstract: Qubits encoded in atomic states separated by optical frequencies are an important resource in quantum science. However, the control of such optical qubits has lagged behind that of counterparts operating in radiofrequency regimes. Here we work to close this gap, demonstrating single-qubit Clifford gates on a register of over 100 strontium optical qubits with fidelity $\\mathcal{F}=0.9999606(14)$. We perform a detailed study of dominant error sources for optical qubit gates, finding reasonable agreement between experimentally characterized gate performance and analytic error modeling over a wide range of parameters. Crucially, we show that this performance does not require state-of-the-art frequency stability, demonstrating $\\mathcal{F}=0.9999509(18)$ with widely available, commercial laser technology. These results mark a major advance in the control of optical qubits and serve as a stepping stone towards more complex circuit-based state preparation with optical qubits.",
+      "tags": [
+        "arXiv",
+        "quant-ph"
+      ],
+      "url": "https://arxiv.org/abs/2612.46369",
+      "pdfUrl": "https://arxiv.org/pdf/2612.46369"
+    },
+    {
+      "id": "arxiv:2612.45820",
+      "title": "Distcert: certified bounds on the distance of quantum CSS codes",
+      "subtitle": "ARXIV · QUANT-PH · PREPRINT SIGNAL",
+      "category": "RESEARCH FEED / 研究动态",
+      "source": "arXiv",
+      "sourceId": "arxiv-quant-ph",
+      "sourceCategory": "arXiv · quant-ph",
+      "author": "Dongheng Qian, Tianyi Li",
+      "date": "2026.12.30",
+      "publishedAt": "2026-12-30T05:45:11.383Z",
+      "summary": "arXiv:2612.45820v1 Announce Type: new Abstract: The distance of a quantum error-correcting code determines how many errors it is guaranteed to correct, but computing it is NP-hard. For many large quantum low-density parity-check codes, the reported distance is therefore either an upper bound found by a heuristic search or the result of an exhaustive search that can be confirmed only by trusting or rerunning the program. We present Distcert, a fast tool that computes certified upper and lower bounds on the distance of Calderbank-Shor-Steane codes and determines the distance exactly when the two bounds meet. Each upper bound comes with an explicit logical operator. Each lower bound comes with a certificate, a record of the branch-and-bound proof carried out by the lower-bound search, which a separate checker verifies step by step from the check matrices alone. On 169 codes with up to 5278 qubits, most of them from published benchmarks, Distcert finds logical operators of the lightest known weight faster than existing searches, by a factor that grows with the distance from about 1.5 to more than 60. Its certified lower bounds are higher on average than those of existing exact solvers at every time we examine, and it proves more distances than any of these solvers. Distcert thus backs every bound it reports with independently checkable evidence while running considerably faster than existing tools.",
+      "content": "arXiv:2612.45820v1 Announce Type: new Abstract: The distance of a quantum error-correcting code determines how many errors it is guaranteed to correct, but computing it is NP-hard. For many large quantum low-density parity-check codes, the reported distance is therefore either an upper bound found by a heuristic search or the result of an exhaustive search that can be confirmed only by trusting or rerunning the program. We present Distcert, a fast tool that computes certified upper and lower bounds on the distance of Calderbank-Shor-Steane codes and determines the distance exactly when the two bounds meet. Each upper bound comes with an explicit logical operator. Each lower bound comes with a certificate, a record of the branch-and-bound proof carried out by the lower-bound search, which a separate checker verifies step by step from the check matrices alone. On 169 codes with up to 5278 qubits, most of them from published benchmarks, Distcert finds logical operators of the lightest known weight faster than existing searches, by a factor that grows with the distance from about 1.5 to more than 60. Its certified lower bounds are higher on average than those of existing exact solvers at every time we examine, and it proves more distances than any of these solvers. Distcert thus backs every bound it reports with independently checkable evidence while running considerably faster than existing tools.",
+      "tags": [
+        "arXiv",
+        "quant-ph"
+      ],
+      "url": "https://arxiv.org/abs/2612.45820",
+      "pdfUrl": "https://arxiv.org/pdf/2612.45820"
+    },
+    {
+      "id": "arxiv:2612.45821",
+      "title": "Pathological Examples of Quantum Phase Estimation Ringing Error",
+      "subtitle": "ARXIV · QUANT-PH · PREPRINT SIGNAL",
+      "category": "RESEARCH FEED / 研究动态",
+      "source": "arXiv",
+      "sourceId": "arxiv-quant-ph",
+      "sourceCategory": "arXiv · quant-ph",
+      "author": "Elijah Pelofske, Stephan Eidenbenz",
+      "date": "2026.12.30",
+      "publishedAt": "2026-12-30T05:45:11.383Z",
+      "summary": "arXiv:2612.45821v1 Announce Type: new Abstract: We describe time evolution choices in standard Trotterized Quantum Phase Estimation (QPE), where the goal is to compute the minimum eigenvalue of a quantum Hamiltonian, which result in surprisingly large eigenvalue estimation errors. This occurs due to the inherent ringing in standard QPE, which becomes maximally amplified for evolution times that place the QPE phase in between two grid-points because of boundary discontinuity effects, and small evolution times then cause coarse energy resolution further amplifying decoded eigenvalue errors. In addition to spectral leakage, these mid-point evolution times also naturally maximize phase discretization error. We show that these pathological unitary evolution times can result in ringing, with $14$ phase qubits, which translates into eigenvalue estimates whose absolute magnitude are up to four orders of magnitude greater than either the true minimum or maximum eigenvalues of a quantum Hamiltonian, with a probability that is dependent on the exact time evolution used. This ringing error is an inherent property of standard Hadamard-initialized phase register QPE, and is not due to other types of QPE error such as Trotter error or imperfect initial state overlap. This evolution time choice is pathological in the sense that it is an extremely careful choice, which in fact requires knowing the minimum eigenvalue, and therefore does not report average case or best case QPE error rates. Instead, this shows worst-case evolution time parameter setting of QPE, and further motivates the use of existing techniques such as evolution time randomization, tapered coherent QPE, and optimizing the time evolution.",
+      "content": "arXiv:2612.45821v1 Announce Type: new Abstract: We describe time evolution choices in standard Trotterized Quantum Phase Estimation (QPE), where the goal is to compute the minimum eigenvalue of a quantum Hamiltonian, which result in surprisingly large eigenvalue estimation errors. This occurs due to the inherent ringing in standard QPE, which becomes maximally amplified for evolution times that place the QPE phase in between two grid-points because of boundary discontinuity effects, and small evolution times then cause coarse energy resolution further amplifying decoded eigenvalue errors. In addition to spectral leakage, these mid-point evolution times also naturally maximize phase discretization error. We show that these pathological unitary evolution times can result in ringing, with $14$ phase qubits, which translates into eigenvalue estimates whose absolute magnitude are up to four orders of magnitude greater than either the true minimum or maximum eigenvalues of a quantum Hamiltonian, with a probability that is dependent on the exact time evolution used. This ringing error is an inherent property of standard Hadamard-initialized phase register QPE, and is not due to other types of QPE error such as Trotter error or imperfect initial state overlap. This evolution time choice is pathological in the sense that it is an extremely careful choice, which in fact requires knowing the minimum eigenvalue, and therefore does not report average case or best case QPE error rates. Instead, this shows worst-case evolution time parameter setting of QPE, and further motivates the use of existing techniques such as evolution time randomization, tapered coherent QPE, and optimizing the time evolution.",
+      "tags": [
+        "arXiv",
+        "quant-ph"
+      ],
+      "url": "https://arxiv.org/abs/2612.45821",
+      "pdfUrl": "https://arxiv.org/pdf/2612.45821"
+    },
+    {
+      "id": "arxiv:2612.45824",
+      "title": "Learning the quantum information geometry of QAOA",
+      "subtitle": "ARXIV · QUANT-PH · PREPRINT SIGNAL",
+      "category": "RESEARCH FEED / 研究动态",
+      "source": "arXiv",
+      "sourceId": "arxiv-quant-ph",
+      "sourceCategory": "arXiv · quant-ph",
+      "author": "Cong Luo",
+      "date": "2026.12.30",
+      "publishedAt": "2026-12-30T05:45:11.383Z",
+      "summary": "arXiv:2612.45824v1 Announce Type: new Abstract: The quantum Fisher information matrix (QFIM) describes the local distinguishability of parameterized quantum states and supplies the geometry underlying quantum natural gradient for optimization. Acquiring this matrix during optimization, however, introduces additional quantum circuit evaluation overhead. We investigate whether the normalized QFIM of the Quantum Approximate Optimization Algorithm (QAOA) can be learned on small systems and predicted at larger system sizes and an unseen intermediate circuit depth. Our model combines a graph representation of the problem Hamiltonian with QAOA parameter embeddings through cross-attention, and constructs a symmetric positive semidefinite matrix. Shared network weights accommodate different numbers of qubits and circuit parameters. Trained on data from statevector simulations of 6, 8, and 10 qubits and QAOA depths 10 and 20, the model transfers without retraining to systems of up to 18 qubits at those depths. It also predicts geometry at the unseen intermediate depth 15, including at unseen system sizes. On larger systems at the training depths, matrix cosine similarity ranges from 0.91 to 0.96 when averaged over Trotterized quantum annealing initializations and early optimization checkpoints. We assess matrix reconstruction and preconditioned gradient alignment separately from downstream optimization tasks. Experiments on spin-glass and Max-Cut Hamiltonians demonstrate useful learned preconditioning under logical quantum query budgets, while showing that geometric accuracy alone does not necessarily translate into greater one-step energy decrease at a fixed Euclidean step length. These results suggest that QAOA geometry learned on small systems can guide optimization on larger systems without additional evaluation for estimating the QFIM during optimization.",
+      "content": "arXiv:2612.45824v1 Announce Type: new Abstract: The quantum Fisher information matrix (QFIM) describes the local distinguishability of parameterized quantum states and supplies the geometry underlying quantum natural gradient for optimization. Acquiring this matrix during optimization, however, introduces additional quantum circuit evaluation overhead. We investigate whether the normalized QFIM of the Quantum Approximate Optimization Algorithm (QAOA) can be learned on small systems and predicted at larger system sizes and an unseen intermediate circuit depth. Our model combines a graph representation of the problem Hamiltonian with QAOA parameter embeddings through cross-attention, and constructs a symmetric positive semidefinite matrix. Shared network weights accommodate different numbers of qubits and circuit parameters. Trained on data from statevector simulations of 6, 8, and 10 qubits and QAOA depths 10 and 20, the model transfers without retraining to systems of up to 18 qubits at those depths. It also predicts geometry at the unseen intermediate depth 15, including at unseen system sizes. On larger systems at the training depths, matrix cosine similarity ranges from 0.91 to 0.96 when averaged over Trotterized quantum annealing initializations and early optimization checkpoints. We assess matrix reconstruction and preconditioned gradient alignment separately from downstream optimization tasks. Experiments on spin-glass and Max-Cut Hamiltonians demonstrate useful learned preconditioning under logical quantum query budgets, while showing that geometric accuracy alone does not necessarily translate into greater one-step energy decrease at a fixed Euclidean step length. These results suggest that QAOA geometry learned on small systems can guide optimization on larger systems without additional evaluation for estimating the QFIM during optimization.",
+      "tags": [
+        "arXiv",
+        "quant-ph"
+      ],
+      "url": "https://arxiv.org/abs/2612.45824",
+      "pdfUrl": "https://arxiv.org/pdf/2612.45824"
+    },
+    {
+      "id": "arxiv:2612.45826",
+      "title": "Demonstrating three-copy activation of genuine multipartite entanglement from a two-copy biseparable state: Climbing the activation hierarchy",
+      "subtitle": "ARXIV · QUANT-PH · PREPRINT SIGNAL",
+      "category": "RESEARCH FEED / 研究动态",
+      "source": "arXiv",
+      "sourceId": "arxiv-quant-ph",
+      "sourceCategory": "arXiv · quant-ph",
+      "author": "Robert St\\'arek, Olga Leskovjanov\\'a, Ladislav Mi\\v{s}ta Jr",
+      "date": "2026.12.30",
+      "publishedAt": "2026-12-30T05:45:11.383Z",
+      "summary": "arXiv:2612.45826v1 Announce Type: new Abstract: Quantum resources can sometimes emerge from the mere combination of states that individually lack them. Genuine multipartite entanglement (GME) exhibits this phenomenon even for identical copies of a biseparable state, giving rise to an activation hierarchy determined by the minimum number of copies required. Here, we probe the GME activation hierarchy beyond the two-copy regime on a superconducting quantum processor. We prepare a biseparable three-qubit state that exhibits GME when three copies are combined, while any two remain biseparable. We certify three-copy GME by directly measuring a fully decomposable entanglement witness. The biseparability of all two-copy marginals is supported by quantum state tomography and iterative state subtraction, assuming negligible correlations between copies. We further explore the activation hierarchy through four-copy measurements and tomography-based predictions for up to five copies. We also present preliminary evidence that GME activated from two copies can be compressed into a single three-qubit state. Our results show that GME activation beyond two copies is feasible with current technology and suggest a route to harnessing entanglement otherwise inaccessible at the single-copy level.",
+      "content": "arXiv:2612.45826v1 Announce Type: new Abstract: Quantum resources can sometimes emerge from the mere combination of states that individually lack them. Genuine multipartite entanglement (GME) exhibits this phenomenon even for identical copies of a biseparable state, giving rise to an activation hierarchy determined by the minimum number of copies required. Here, we probe the GME activation hierarchy beyond the two-copy regime on a superconducting quantum processor. We prepare a biseparable three-qubit state that exhibits GME when three copies are combined, while any two remain biseparable. We certify three-copy GME by directly measuring a fully decomposable entanglement witness. The biseparability of all two-copy marginals is supported by quantum state tomography and iterative state subtraction, assuming negligible correlations between copies. We further explore the activation hierarchy through four-copy measurements and tomography-based predictions for up to five copies. We also present preliminary evidence that GME activated from two copies can be compressed into a single three-qubit state. Our results show that GME activation beyond two copies is feasible with current technology and suggest a route to harnessing entanglement otherwise inaccessible at the single-copy level.",
+      "tags": [
+        "arXiv",
+        "quant-ph"
+      ],
+      "url": "https://arxiv.org/abs/2612.45826",
+      "pdfUrl": "https://arxiv.org/pdf/2612.45826"
+    },
+    {
+      "id": "arxiv:2612.45841",
+      "title": "Beyond LXEB: Likelihood-Based Tests for Certified Randomness from Random Circuit Sampling",
+      "subtitle": "ARXIV · QUANT-PH · PREPRINT SIGNAL",
+      "category": "RESEARCH FEED / 研究动态",
+      "source": "arXiv",
+      "sourceId": "arxiv-quant-ph",
+      "sourceCategory": "arXiv · quant-ph",
+      "author": "Dongwei Shi, Ruiqian Su, Jing Lei, Xiu Yang",
+      "date": "2026.12.30",
+      "publishedAt": "2026-12-30T05:45:11.383Z",
+      "summary": "arXiv:2612.45841v1 Announce Type: new Abstract: Certified randomness based on random circuit sampling (RCS) is among the early applications of quantum computing to demonstrate practical utility, but the high cost of classical verification makes verified samples a scarce resource. In this work, we develop likelihood-based tests that reduce the number of verified samples needed to distinguish an honest server from an adversary that mixes quantum samples with classically simulated ones. We compare these tests with the standard linear cross-entropy benchmarking and provide strong theoretical and numerical evidence that they require fewer verified samples at the same error rates. We further confirm this advantage using publicly available data from a certified randomness experiment on quantum hardware.",
+      "content": "arXiv:2612.45841v1 Announce Type: new Abstract: Certified randomness based on random circuit sampling (RCS) is among the early applications of quantum computing to demonstrate practical utility, but the high cost of classical verification makes verified samples a scarce resource. In this work, we develop likelihood-based tests that reduce the number of verified samples needed to distinguish an honest server from an adversary that mixes quantum samples with classically simulated ones. We compare these tests with the standard linear cross-entropy benchmarking and provide strong theoretical and numerical evidence that they require fewer verified samples at the same error rates. We further confirm this advantage using publicly available data from a certified randomness experiment on quantum hardware.",
+      "tags": [
+        "arXiv",
+        "quant-ph"
+      ],
+      "url": "https://arxiv.org/abs/2612.45841",
+      "pdfUrl": "https://arxiv.org/pdf/2612.45841"
+    },
+    {
+      "id": "arxiv:2612.45847",
+      "title": "Explicit Circuits for a Quantum BPX Preconditioner and Benchmarks on Solving Poisson Equations",
+      "subtitle": "ARXIV · QUANT-PH · PREPRINT SIGNAL",
+      "category": "RESEARCH FEED / 研究动态",
+      "source": "arXiv",
+      "sourceId": "arxiv-quant-ph",
+      "sourceCategory": "arXiv · quant-ph",
+      "author": "Chuwen Ma, Zihao Tang",
+      "date": "2026.12.30",
+      "publishedAt": "2026-12-30T05:45:11.383Z",
+      "summary": "arXiv:2612.45847v1 Announce Type: new Abstract: We construct explicit quantum circuits and derive exact gate counts to assess how Bramble--Pasciak--Xu (BPX) preconditioning affects the cost of solving the $d$-dimensional Poisson equation by finite differences. We prove that the condition number of the preconditioned matrix on its positive spectrum is $O(d)$ uniformly in the mesh size $h=2^{-L}$. This bound is sharp when $dh^2\\le 1$. Applying quantum singular value transformation (QSVT) to the preconditioned gradient and its adjoint, we prepare the normalized multilevel coefficient state to accuracy $\\epsilon$ with constant success probability. Including amplitude amplification, the algorithm uses $O(d)$ calls to the preparation oracle for the preconditioned right-hand side or its adjoint and $O(d^{5/2}\\sqrt{L}\\,(L+\\log d)\\log(d/\\epsilon))$ additional elementary gates. We compare the oracle requirements and query costs of representative quantum linear solvers. Circuit simulations show second-order spatial convergence. In our benchmarks, BPX--QSVT makes substantially fewer matrix queries than direct QSVT, reducing their total gate count despite the higher cost per query.",
+      "content": "arXiv:2612.45847v1 Announce Type: new Abstract: We construct explicit quantum circuits and derive exact gate counts to assess how Bramble--Pasciak--Xu (BPX) preconditioning affects the cost of solving the $d$-dimensional Poisson equation by finite differences. We prove that the condition number of the preconditioned matrix on its positive spectrum is $O(d)$ uniformly in the mesh size $h=2^{-L}$. This bound is sharp when $dh^2\\le 1$. Applying quantum singular value transformation (QSVT) to the preconditioned gradient and its adjoint, we prepare the normalized multilevel coefficient state to accuracy $\\epsilon$ with constant success probability. Including amplitude amplification, the algorithm uses $O(d)$ calls to the preparation oracle for the preconditioned right-hand side or its adjoint and $O(d^{5/2}\\sqrt{L}\\,(L+\\log d)\\log(d/\\epsilon))$ additional elementary gates. We compare the oracle requirements and query costs of representative quantum linear solvers. Circuit simulations show second-order spatial convergence. In our benchmarks, BPX--QSVT makes substantially fewer matrix queries than direct QSVT, reducing their total gate count despite the higher cost per query.",
+      "tags": [
+        "arXiv",
+        "quant-ph"
+      ],
+      "url": "https://arxiv.org/abs/2612.45847",
+      "pdfUrl": "https://arxiv.org/pdf/2612.45847"
+    },
+    {
+      "id": "arxiv:2612.45892",
+      "title": "Bell inequality violation with locality in nonperturbative Everett quantum field theory",
+      "subtitle": "ARXIV · QUANT-PH · PREPRINT SIGNAL",
+      "category": "RESEARCH FEED / 研究动态",
+      "source": "arXiv",
+      "sourceId": "arxiv-quant-ph",
+      "sourceCategory": "arXiv · quant-ph",
+      "author": "Mark A. Rubin",
+      "date": "2026.12.30",
+      "publishedAt": "2026-12-30T05:45:11.383Z",
+      "summary": "arXiv:2612.45892v1 Announce Type: new Abstract: A local model of the Einstein-Podolsky-Rosen-Bohm (EPRB) experiment in nonrelativistic Everett quantum field theory, previously analyzed with the help of perturbation theory [M. A. Rubin, Found. Phys. vol. 41, 1236-1262 (2011)], is here treated in a completely nonperturbative manner. The locality of the model is established by making reference to a field-theoretic version of the Deutsch-Hayden representation. Perturbation theory is avoided throughout by considering particles and observers in narrow localized wave packets, allowing the use of a self-consistent form of the sudden approximation. The model employs an interpretational rule that allows for the implementation of ideal measurement in Everett quantum field theory and by virtue of which the existence and locations of Everett copies of observers subsequent to measurement interactions follow directly from the mathematical formalism. The EPRB correlations that are computed violate Bell inequalities, locality notwithstanding.",
+      "content": "arXiv:2612.45892v1 Announce Type: new Abstract: A local model of the Einstein-Podolsky-Rosen-Bohm (EPRB) experiment in nonrelativistic Everett quantum field theory, previously analyzed with the help of perturbation theory [M. A. Rubin, Found. Phys. vol. 41, 1236-1262 (2011)], is here treated in a completely nonperturbative manner. The locality of the model is established by making reference to a field-theoretic version of the Deutsch-Hayden representation. Perturbation theory is avoided throughout by considering particles and observers in narrow localized wave packets, allowing the use of a self-consistent form of the sudden approximation. The model employs an interpretational rule that allows for the implementation of ideal measurement in Everett quantum field theory and by virtue of which the existence and locations of Everett copies of observers subsequent to measurement interactions follow directly from the mathematical formalism. The EPRB correlations that are computed violate Bell inequalities, locality notwithstanding.",
+      "tags": [
+        "arXiv",
+        "quant-ph"
+      ],
+      "url": "https://arxiv.org/abs/2612.45892",
+      "pdfUrl": "https://arxiv.org/pdf/2612.45892"
+    },
+    {
+      "id": "arxiv:2612.45969",
+      "title": "Quantum analogue integration",
+      "subtitle": "ARXIV · QUANT-PH · PREPRINT SIGNAL",
+      "category": "RESEARCH FEED / 研究动态",
+      "source": "arXiv",
+      "sourceId": "arxiv-quant-ph",
+      "sourceCategory": "arXiv · quant-ph",
+      "author": "Boaz Tamir",
+      "date": "2026.12.30",
+      "publishedAt": "2026-12-30T05:45:11.383Z",
+      "summary": "arXiv:2612.45969v1 Announce Type: new Abstract: A resonantly driven atom accumulates the time integral of a signal in its rotation angle. Can a second atom integrate the signal a second time? We derive the response of two atoms coupled by coherent excitation exchange. In the weak-drive limit the response kernel is sinusoidal. Over times short compared with the exchange time it approaches the linear kernel of a double integrator. Adding a third atom gives a quadratic response kernel at short times and hence a triple integral. A transverse spin measurement recovers the signed output in either case.",
+      "content": "arXiv:2612.45969v1 Announce Type: new Abstract: A resonantly driven atom accumulates the time integral of a signal in its rotation angle. Can a second atom integrate the signal a second time? We derive the response of two atoms coupled by coherent excitation exchange. In the weak-drive limit the response kernel is sinusoidal. Over times short compared with the exchange time it approaches the linear kernel of a double integrator. Adding a third atom gives a quadratic response kernel at short times and hence a triple integral. A transverse spin measurement recovers the signed output in either case.",
+      "tags": [
+        "arXiv",
+        "quant-ph"
+      ],
+      "url": "https://arxiv.org/abs/2612.45969",
+      "pdfUrl": "https://arxiv.org/pdf/2612.45969"
+    },
+    {
+      "id": "arxiv:2612.45976",
+      "title": "Classical Feedback Enables Quadratic Savings in Distributed Quantum Readout",
+      "subtitle": "ARXIV · QUANT-PH · PREPRINT SIGNAL",
+      "category": "RESEARCH FEED / 研究动态",
+      "source": "arXiv",
+      "sourceId": "arxiv-quant-ph",
+      "sourceCategory": "arXiv · quant-ph",
+      "author": "Yu Wang, Keren Li",
+      "date": "2026.12.30",
+      "publishedAt": "2026-12-30T05:45:11.383Z",
+      "summary": "arXiv:2612.45976v1 Announce Type: new Abstract: How much quantum communication is required to estimate a joint observable across two laboratories while matching the sample complexity of a global measurement? For $N=\\Theta(\\varepsilon^{-2})$ pairs of $n$-qubit registers with $2^n\\geq\\varepsilon^{-2}$, we show that estimating a bounded observable to accuracy $\\varepsilon$ requires $\\Theta(nN)$ qubits in the worst case under one-way communication, even if all samples are encoded jointly. With coherent access to all samples, adding classical feedback reduces the optimal cost to $\\Theta(n\\sqrt N)$ qubits. Our protocol coherently encodes information from the quantum samples as relative phases for quantum counting, while uniformly random classical replies specify the phase corrections needed to preserve interference. For a family of separable states, we identify a high-dimensional regime in which the optimal Fisher information at zero correlation grows linearly with the per-execution communication budget under one-way protocols and quadratically with feedback, up to saturation. Retaining $99\\%$ of the quantum Fisher information with feedback requires only $\\Theta(n\\sqrt N)$ qubits, whereas full retention requires exactly $nN$ qubits.",
+      "content": "arXiv:2612.45976v1 Announce Type: new Abstract: How much quantum communication is required to estimate a joint observable across two laboratories while matching the sample complexity of a global measurement? For $N=\\Theta(\\varepsilon^{-2})$ pairs of $n$-qubit registers with $2^n\\geq\\varepsilon^{-2}$, we show that estimating a bounded observable to accuracy $\\varepsilon$ requires $\\Theta(nN)$ qubits in the worst case under one-way communication, even if all samples are encoded jointly. With coherent access to all samples, adding classical feedback reduces the optimal cost to $\\Theta(n\\sqrt N)$ qubits. Our protocol coherently encodes information from the quantum samples as relative phases for quantum counting, while uniformly random classical replies specify the phase corrections needed to preserve interference. For a family of separable states, we identify a high-dimensional regime in which the optimal Fisher information at zero correlation grows linearly with the per-execution communication budget under one-way protocols and quadratically with feedback, up to saturation. Retaining $99\\%$ of the quantum Fisher information with feedback requires only $\\Theta(n\\sqrt N)$ qubits, whereas full retention requires exactly $nN$ qubits.",
+      "tags": [
+        "arXiv",
+        "quant-ph"
+      ],
+      "url": "https://arxiv.org/abs/2612.45976",
+      "pdfUrl": "https://arxiv.org/pdf/2612.45976"
+    },
+    {
+      "id": "arxiv:2612.45627",
+      "title": "Distilling Magic States from Heterogeneous Inputs",
+      "subtitle": "ARXIV · QUANT-PH · PREPRINT SIGNAL",
+      "category": "RESEARCH FEED / 研究动态",
+      "source": "arXiv",
+      "sourceId": "arxiv-quant-ph",
+      "sourceCategory": "arXiv · quant-ph",
+      "author": "Songqinghao Yang",
+      "date": "2026.12.30",
+      "publishedAt": "2026-12-30T05:45:11.382Z",
+      "summary": "arXiv:2612.45627v1 Announce Type: new Abstract: Can distillation match the cleanest of several independent magic states? Without a bound on the spread of their errors, no fixed stabilizer protocol can guarantee this in prime dimension. Even a finite error factor forces the acceptance rate to vanish as identical inputs approach perfection. For qubit $T$ states with bounded infidelity spread, I find the leading cost of unequal errors at fixed minimum acceptance rate. For independent errors, I give sharp output error bounds at every success rate of the qubit Reed--Muller codes.",
+      "content": "arXiv:2612.45627v1 Announce Type: new Abstract: Can distillation match the cleanest of several independent magic states? Without a bound on the spread of their errors, no fixed stabilizer protocol can guarantee this in prime dimension. Even a finite error factor forces the acceptance rate to vanish as identical inputs approach perfection. For qubit $T$ states with bounded infidelity spread, I find the leading cost of unequal errors at fixed minimum acceptance rate. For independent errors, I give sharp output error bounds at every success rate of the qubit Reed--Muller codes.",
+      "tags": [
+        "arXiv",
+        "quant-ph"
+      ],
+      "url": "https://arxiv.org/abs/2612.45627",
+      "pdfUrl": "https://arxiv.org/pdf/2612.45627"
+    },
+    {
+      "id": "arxiv:2612.45638",
+      "title": "Decoherence-based vulnerabilities in entanglement-based quantum networks",
+      "subtitle": "ARXIV · QUANT-PH · PREPRINT SIGNAL",
+      "category": "RESEARCH FEED / 研究动态",
+      "source": "arXiv",
+      "sourceId": "arxiv-quant-ph",
+      "sourceCategory": "arXiv · quant-ph",
+      "author": "Robert Oku{\\l}a",
+      "date": "2026.12.30",
+      "publishedAt": "2026-12-30T05:45:11.382Z",
+      "summary": "arXiv:2612.45638v1 Announce Type: new Abstract: We study environmental information leakage in entanglement-based quantum communication protocols, including E91 quantum key distribution, Greenberger-Horne-Zeilinger quantum secret sharing, and deterministic quantum secure direct communication. Using a system-apparatus-environment model, we quantify leakage through optimal discrimination of environmental records. Numerical results show that joint access to the environments of separated laboratories can improve key-bit guessing in E91 and reveal the parity information underlying secret sharing. Increasing isolation suppresses the environmental advantage, which vanishes at complete decoupling. Complementing the measurement model, we derive the conditional joint state of remote qubits and their environments after entanglement swapping preceded by independent pure-dephasing interactions, explicitly retaining the environmental correlations, and obtain the analytical distinguishability of an E91 key bit, showing how an eavesdropper's guessing probability can depend on the environmental states despite interaction-time-independent key outcomes. This establishes a novel class of quantum communication vulnerability, provides theoretical foundations for its use across quantum networks, and guides experimental validation of how apparatus--environment interactions challenge cryptographic security assumptions.",
+      "content": "arXiv:2612.45638v1 Announce Type: new Abstract: We study environmental information leakage in entanglement-based quantum communication protocols, including E91 quantum key distribution, Greenberger-Horne-Zeilinger quantum secret sharing, and deterministic quantum secure direct communication. Using a system-apparatus-environment model, we quantify leakage through optimal discrimination of environmental records. Numerical results show that joint access to the environments of separated laboratories can improve key-bit guessing in E91 and reveal the parity information underlying secret sharing. Increasing isolation suppresses the environmental advantage, which vanishes at complete decoupling. Complementing the measurement model, we derive the conditional joint state of remote qubits and their environments after entanglement swapping preceded by independent pure-dephasing interactions, explicitly retaining the environmental correlations, and obtain the analytical distinguishability of an E91 key bit, showing how an eavesdropper's guessing probability can depend on the environmental states despite interaction-time-independent key outcomes. This establishes a novel class of quantum communication vulnerability, provides theoretical foundations for its use across quantum networks, and guides experimental validation of how apparatus--environment interactions challenge cryptographic security assumptions.",
+      "tags": [
+        "arXiv",
+        "quant-ph"
+      ],
+      "url": "https://arxiv.org/abs/2612.45638",
+      "pdfUrl": "https://arxiv.org/pdf/2612.45638"
+    },
+    {
+      "id": "arxiv:2612.45661",
+      "title": "Information Backflow and Charging Performance of a Two-Atom Quantum Battery in a Zero-Index Metamaterial",
+      "subtitle": "ARXIV · QUANT-PH · PREPRINT SIGNAL",
+      "category": "RESEARCH FEED / 研究动态",
+      "source": "arXiv",
+      "sourceId": "arxiv-quant-ph",
+      "sourceCategory": "arXiv · quant-ph",
+      "author": "Meysam Helmi Barati Farimani, Ali Mortezapour",
+      "date": "2026.12.30",
+      "publishedAt": "2026-12-30T05:45:11.382Z",
+      "summary": "arXiv:2612.45661v1 Announce Type: new Abstract: We investigate the non-Markovian dynamics and charging performance of a two-atom quantum battery embedded in a zero-index metamaterial. The dynamics are governed by symmetric and antisymmetric collective modes coupled to a structured reservoir. We quantify information backflow using the BLP measure and optimize the initial-state pair within the single-excitation subspace. An analytical reduction of the trace distance enables this optimization via a one-dimensional search. We compare the optimized measure with that of the symmetric antisymmetric state pair and examine the information backflow accessible to the battery. We then study the effects of interatomic interaction, surface-plasmon coupling strength, and detuning on stored energy, average charging power, and ergotropy. The results show that persistent energy oscillations do not necessarily enhance extractable work. Moreover, the relationship between maximum ergotropy and accumulated battery-accessible information backflow depends on the system parameters, demonstrating that information backflow alone is not a universal indicator of improved battery performance.",
+      "content": "arXiv:2612.45661v1 Announce Type: new Abstract: We investigate the non-Markovian dynamics and charging performance of a two-atom quantum battery embedded in a zero-index metamaterial. The dynamics are governed by symmetric and antisymmetric collective modes coupled to a structured reservoir. We quantify information backflow using the BLP measure and optimize the initial-state pair within the single-excitation subspace. An analytical reduction of the trace distance enables this optimization via a one-dimensional search. We compare the optimized measure with that of the symmetric antisymmetric state pair and examine the information backflow accessible to the battery. We then study the effects of interatomic interaction, surface-plasmon coupling strength, and detuning on stored energy, average charging power, and ergotropy. The results show that persistent energy oscillations do not necessarily enhance extractable work. Moreover, the relationship between maximum ergotropy and accumulated battery-accessible information backflow depends on the system parameters, demonstrating that information backflow alone is not a universal indicator of improved battery performance.",
+      "tags": [
+        "arXiv",
+        "quant-ph"
+      ],
+      "url": "https://arxiv.org/abs/2612.45661",
+      "pdfUrl": "https://arxiv.org/pdf/2612.45661"
+    },
+    {
+      "id": "arxiv:2612.45665",
+      "title": "Measures of Noncommutativity and the Bell--CHSH Inequality in Jordan Algebras",
+      "subtitle": "ARXIV · QUANT-PH · PREPRINT SIGNAL",
+      "category": "RESEARCH FEED / 研究动态",
+      "source": "arXiv",
+      "sourceId": "arxiv-quant-ph",
+      "sourceCategory": "arXiv · quant-ph",
+      "author": "Yuichiro Kitajima",
+      "date": "2026.12.30",
+      "publishedAt": "2026-12-30T05:45:11.382Z",
+      "summary": "arXiv:2612.45665v1 Announce Type: new Abstract: We define a positive algebraic measure of noncommutativity on arbitrary unital JB algebras as the negative of the commutator-square polynomial formulated in Jordan's 1933 paper. We then investigate its quantitative relation to violations of the Bell--CHSH inequality in JBW algebras. We regard mutually operator-commuting subalgebras of a single algebra as subsystems, formulating correlations between observables without tensor products. For locally operator-commuting quadruples of contractions, we derive correlation bounds in terms of local noncommutativity measures. For a fixed locally operator-commuting quadruple of symmetries, let $\\beta$ be the supremum of the normalized Bell--CHSH correlation over normal states. We obtain $\\beta^2=1+\\frac{1}{4}\\|C_a\\circ C_b\\|^{1/2}$, where $C_a$ and $C_b$ are the local noncommutativity measures. Under the Schlieder property, this simplifies to $\\beta^2=1+\\frac{1}{4}\\sqrt{\\|C_a\\|\\,\\|C_b\\|}$.",
+      "content": "arXiv:2612.45665v1 Announce Type: new Abstract: We define a positive algebraic measure of noncommutativity on arbitrary unital JB algebras as the negative of the commutator-square polynomial formulated in Jordan's 1933 paper. We then investigate its quantitative relation to violations of the Bell--CHSH inequality in JBW algebras. We regard mutually operator-commuting subalgebras of a single algebra as subsystems, formulating correlations between observables without tensor products. For locally operator-commuting quadruples of contractions, we derive correlation bounds in terms of local noncommutativity measures. For a fixed locally operator-commuting quadruple of symmetries, let $\\beta$ be the supremum of the normalized Bell--CHSH correlation over normal states. We obtain $\\beta^2=1+\\frac{1}{4}\\|C_a\\circ C_b\\|^{1/2}$, where $C_a$ and $C_b$ are the local noncommutativity measures. Under the Schlieder property, this simplifies to $\\beta^2=1+\\frac{1}{4}\\sqrt{\\|C_a\\|\\,\\|C_b\\|}$.",
+      "tags": [
+        "arXiv",
+        "quant-ph"
+      ],
+      "url": "https://arxiv.org/abs/2612.45665",
+      "pdfUrl": "https://arxiv.org/pdf/2612.45665"
+    },
+    {
+      "id": "arxiv:2612.45747",
+      "title": "Observational entropy and the cost of certifying energy descent under restricted quantum control",
+      "subtitle": "ARXIV · QUANT-PH · PREPRINT SIGNAL",
+      "category": "RESEARCH FEED / 研究动态",
+      "source": "arXiv",
+      "sourceId": "arxiv-quant-ph",
+      "sourceCategory": "arXiv · quant-ph",
+      "author": "Xiang Zhou, Xiao-Lu Tan, Yu-Xuan Lin",
+      "date": "2026.12.30",
+      "publishedAt": "2026-12-30T05:45:11.382Z",
+      "summary": "arXiv:2612.45747v1 Announce Type: new Abstract: A detector can distinguish sectors that a control line must rotate together. Can these labels help certify an energy decrease on a fresh copy? For a fixed projective readout and sectorwise Pauli rotations, the optimal exponent for strict descent with adjustable small angles equals the largest observational entropy drop retained by an executable grouping. The generator restricts the classical binary channel quantizer. At a positive target, one compatible state minimizes the gain of every allowed pulse. We use this state to select and test rotations under simultaneous limits on angle size and the number of distinct magnitudes. For one prescribed nonzero angle, fix the signed mean, a magnitude cap below one and interior first and second magnitude moments. Over arbitrary magnitude laws with free sign splitting, the exact entropy drop gives a sharper gain interval than either the third or fourth magnitude moment, apart from degenerate cases. For one such baseline the minimax absolute error with entropy is 55.46\\% smaller than with both moments together. Yet at the same target, each description resolves a decision the other misses, even with five equal weights. Four-spin simulations separate the frequency of certified returns from the mean realized decrease at equal shot and angle budgets.",
+      "content": "arXiv:2612.45747v1 Announce Type: new Abstract: A detector can distinguish sectors that a control line must rotate together. Can these labels help certify an energy decrease on a fresh copy? For a fixed projective readout and sectorwise Pauli rotations, the optimal exponent for strict descent with adjustable small angles equals the largest observational entropy drop retained by an executable grouping. The generator restricts the classical binary channel quantizer. At a positive target, one compatible state minimizes the gain of every allowed pulse. We use this state to select and test rotations under simultaneous limits on angle size and the number of distinct magnitudes. For one prescribed nonzero angle, fix the signed mean, a magnitude cap below one and interior first and second magnitude moments. Over arbitrary magnitude laws with free sign splitting, the exact entropy drop gives a sharper gain interval than either the third or fourth magnitude moment, apart from degenerate cases. For one such baseline the minimax absolute error with entropy is 55.46\\% smaller than with both moments together. Yet at the same target, each description resolves a decision the other misses, even with five equal weights. Four-spin simulations separate the frequency of certified returns from the mean realized decrease at equal shot and angle budgets.",
+      "tags": [
+        "arXiv",
+        "quant-ph"
+      ],
+      "url": "https://arxiv.org/abs/2612.45747",
+      "pdfUrl": "https://arxiv.org/pdf/2612.45747"
+    },
+    {
+      "id": "arxiv:2612.45786",
+      "title": "Exact analytic toolbox for quantum dynamics with tunable noise strength II: time-reversal symmetry",
+      "subtitle": "ARXIV · QUANT-PH · PREPRINT SIGNAL",
+      "category": "RESEARCH FEED / 研究动态",
+      "source": "arXiv",
+      "sourceId": "arxiv-quant-ph",
+      "sourceCategory": "arXiv · quant-ph",
+      "author": "Mert Okyay, Oliver Hart, Rahul Nandkishore, Aaron J. Friedman",
+      "date": "2026.12.30",
+      "publishedAt": "2026-12-30T05:45:11.382Z",
+      "summary": "arXiv:2612.45786v1 Announce Type: new Abstract: We build upon previous work establishing an exact analytic toolbox for characterizing quantum systems subject to noise with tunable strength. Here, we consider the case of time-reversal symmetric noise. Such noise is generically captured by unitary evolution under a random Hamiltonian drawn from the Gaussian Orthogonal Ensemble (GOE) or Gaussian Symplectic Ensemble (GSE), depending on the microscopic degrees of freedom. We compute average channels corresponding to noisy, time-reversal symmetric evolution, along with variances to diagnose \"typicality\" of the average. These quantities are computed in terms of spectral form factors for the respective ensembles, which we compute exactly for arbitrary dimension. The channels include terms not present in the absence of time evolution, which affect the symmetric and antisymmetric parts of an operator differently. We also comment on the analogous channels generated by noisy dynamics with more general symmetries.",
+      "content": "arXiv:2612.45786v1 Announce Type: new Abstract: We build upon previous work establishing an exact analytic toolbox for characterizing quantum systems subject to noise with tunable strength. Here, we consider the case of time-reversal symmetric noise. Such noise is generically captured by unitary evolution under a random Hamiltonian drawn from the Gaussian Orthogonal Ensemble (GOE) or Gaussian Symplectic Ensemble (GSE), depending on the microscopic degrees of freedom. We compute average channels corresponding to noisy, time-reversal symmetric evolution, along with variances to diagnose \"typicality\" of the average. These quantities are computed in terms of spectral form factors for the respective ensembles, which we compute exactly for arbitrary dimension. The channels include terms not present in the absence of time evolution, which affect the symmetric and antisymmetric parts of an operator differently. We also comment on the analogous channels generated by noisy dynamics with more general symmetries.",
+      "tags": [
+        "arXiv",
+        "quant-ph"
+      ],
+      "url": "https://arxiv.org/abs/2612.45786",
+      "pdfUrl": "https://arxiv.org/pdf/2612.45786"
+    },
+    {
+      "id": "arxiv:2612.45795",
+      "title": "Quantum Algorithms for Projected Linear Systems and Linear ODEs with Additive Complexity",
+      "subtitle": "ARXIV · QUANT-PH · PREPRINT SIGNAL",
+      "category": "RESEARCH FEED / 研究动态",
+      "source": "arXiv",
+      "sourceId": "arxiv-quant-ph",
+      "sourceCategory": "arXiv · quant-ph",
+      "author": "Yixuan Liang, Jin-Peng Liu",
+      "date": "2026.12.30",
+      "publishedAt": "2026-12-30T05:45:11.382Z",
+      "summary": "arXiv:2612.45795v1 Announce Type: new Abstract: We give new quantum algorithms for projected linear systems and linear ordinary differential equations (ODEs). Our main idea is to amplify the target component of the solution and use residual correction to achieve additive query complexity. For $x=B^{-1}b$ and an orthogonal projection $\\Pi$, we prepare a state proportional to $\\Pi x$ to error $\\epsilon$. The matrix and initial-state query complexities are $Q_B=O\\left(\\|\\Pi B^{-1}\\|\\frac{\\|x\\|}{\\|\\Pi x\\|}+\\|B^{-1}\\|\\log\\frac{1}{\\epsilon}\\right)$ and $Q_b=O\\left(\\frac{\\|\\Pi B^{-1}\\|}{\\|\\Pi x\\|}\\right)$, respectively. For the time-independent linear ODE $u'(t)=-Au(t)$, the corresponding query complexities for preparing the normalized final state $u(T)/\\|u(T)\\|$ are $Q_A=O\\left(\\alpha T\\max_{0\\le t\\le T}\\|e^{-tA}\\|\\left(\\frac{\\max_{0\\le t\\le T}\\|u(t)\\|}{\\|u(T)\\|}+\\log\\frac{1}{\\epsilon}\\right)\\right)$ and $Q_0=O\\left(\\frac{\\max_{0\\le t\\le T}\\|e^{-tA}\\|}{\\|u(T)\\|}\\right)$, respectively, where $\\alpha$ is the normalization factor of the block-encoding of $A$. We obtain similar query bounds for time-dependent linear ODEs. Neither ODE algorithm requires contractivity or diagonalizability. In all three algorithms, the dependence on the norm ratio and $\\log(1/\\epsilon)$ is additive in the matrix query bound, while the initial-state query bound is independent of $\\epsilon$.",
+      "content": "arXiv:2612.45795v1 Announce Type: new Abstract: We give new quantum algorithms for projected linear systems and linear ordinary differential equations (ODEs). Our main idea is to amplify the target component of the solution and use residual correction to achieve additive query complexity. For $x=B^{-1}b$ and an orthogonal projection $\\Pi$, we prepare a state proportional to $\\Pi x$ to error $\\epsilon$. The matrix and initial-state query complexities are $Q_B=O\\left(\\|\\Pi B^{-1}\\|\\frac{\\|x\\|}{\\|\\Pi x\\|}+\\|B^{-1}\\|\\log\\frac{1}{\\epsilon}\\right)$ and $Q_b=O\\left(\\frac{\\|\\Pi B^{-1}\\|}{\\|\\Pi x\\|}\\right)$, respectively. For the time-independent linear ODE $u'(t)=-Au(t)$, the corresponding query complexities for preparing the normalized final state $u(T)/\\|u(T)\\|$ are $Q_A=O\\left(\\alpha T\\max_{0\\le t\\le T}\\|e^{-tA}\\|\\left(\\frac{\\max_{0\\le t\\le T}\\|u(t)\\|}{\\|u(T)\\|}+\\log\\frac{1}{\\epsilon}\\right)\\right)$ and $Q_0=O\\left(\\frac{\\max_{0\\le t\\le T}\\|e^{-tA}\\|}{\\|u(T)\\|}\\right)$, respectively, where $\\alpha$ is the normalization factor of the block-encoding of $A$. We obtain similar query bounds for time-dependent linear ODEs. Neither ODE algorithm requires contractivity or diagonalizability. In all three algorithms, the dependence on the norm ratio and $\\log(1/\\epsilon)$ is additive in the matrix query bound, while the initial-state query bound is independent of $\\epsilon$.",
+      "tags": [
+        "arXiv",
+        "quant-ph"
+      ],
+      "url": "https://arxiv.org/abs/2612.45795",
+      "pdfUrl": "https://arxiv.org/pdf/2612.45795"
+    },
+    {
+      "id": "arxiv:2612.45798",
+      "title": "Irreversible Entanglement Loss from Bell Twirling in Bosonic Channels",
+      "subtitle": "ARXIV · QUANT-PH · PREPRINT SIGNAL",
+      "category": "RESEARCH FEED / 研究动态",
+      "source": "arXiv",
+      "sourceId": "arxiv-quant-ph",
+      "sourceCategory": "arXiv · quant-ph",
+      "author": "Tingyong Zhao, Tao Wang, Yankai Xu, Yanyan Zeng, Peng Huang",
+      "date": "2026.12.30",
+      "publishedAt": "2026-12-30T05:45:11.382Z",
+      "summary": "arXiv:2612.45798v1 Announce Type: new Abstract: Bell diagonalization preserves all four Bell probabilities, yet it can cause irreversible entanglement loss. We construct one fixed coherent four-level Fock device for which immediate twirling strictly reduces distillable entanglement on every thermal-loss, thermal-amplifier, and additive Gaussian channel that is not entanglement breaking. We bound this loss directly by a Bell coherence. A separate shared probe establishes a fivefold finite-blocklength separation, and a peak photon cutoff strictly lowers two-way capacity near the quantum limit at fixed mean energy.",
+      "content": "arXiv:2612.45798v1 Announce Type: new Abstract: Bell diagonalization preserves all four Bell probabilities, yet it can cause irreversible entanglement loss. We construct one fixed coherent four-level Fock device for which immediate twirling strictly reduces distillable entanglement on every thermal-loss, thermal-amplifier, and additive Gaussian channel that is not entanglement breaking. We bound this loss directly by a Bell coherence. A separate shared probe establishes a fivefold finite-blocklength separation, and a peak photon cutoff strictly lowers two-way capacity near the quantum limit at fixed mean energy.",
+      "tags": [
+        "arXiv",
+        "quant-ph"
+      ],
+      "url": "https://arxiv.org/abs/2612.45798",
+      "pdfUrl": "https://arxiv.org/pdf/2612.45798"
+    },
+    {
+      "id": "arxiv:2612.45816",
+      "title": "Observational entropy and optimal logical recovery with compressed syndromes",
+      "subtitle": "ARXIV · QUANT-PH · PREPRINT SIGNAL",
+      "category": "RESEARCH FEED / 研究动态",
+      "source": "arXiv",
+      "sourceId": "arxiv-quant-ph",
+      "sourceCategory": "arXiv · quant-ph",
+      "author": "Xiang Zhou, Xiao-Lu Tan, Yu-Xun Lin",
+      "date": "2026.12.30",
+      "publishedAt": "2026-12-30T05:45:11.382Z",
+      "summary": "arXiv:2612.45816v1 Announce Type: new Abstract: After a stabilizer syndrome selects a fixed Pauli correction, which part of the record should reach a second controller? We optimize the entanglement fidelity attainable from one further bit. Two dephasing instruments have identical Choi spectra and entry magnitudes under every classical reweighting yet require different optimal partitions. This ambiguity persists near a common unitary. For a family with a reversible branch, majority decides the partition in the direct calibration experiment. A classical record attains the joint minimax optimum for the partition and recovery maps if and only if it determines the signed count. We prove that the exact empirical observational entropy of a binary projective detector with unequal positive ranks on a qubit register determines this count for every known sample size. A lossless index costs as many bits as the count itself. With the report type fixed, two known detector settings admit one numerical entropy threshold with opposite decision directions. On a common sequence of sample sizes, exact purity has a positive error floor at one setting and exact half-order R\\'enyi entropy has inverse-square-root error at the other. A third-order test uses one decision rule throughout the intervening interval. Steane-code calculations show why preserving calibration information and ranking syndrome partitions by an entropy score are different tasks.",
+      "content": "arXiv:2612.45816v1 Announce Type: new Abstract: After a stabilizer syndrome selects a fixed Pauli correction, which part of the record should reach a second controller? We optimize the entanglement fidelity attainable from one further bit. Two dephasing instruments have identical Choi spectra and entry magnitudes under every classical reweighting yet require different optimal partitions. This ambiguity persists near a common unitary. For a family with a reversible branch, majority decides the partition in the direct calibration experiment. A classical record attains the joint minimax optimum for the partition and recovery maps if and only if it determines the signed count. We prove that the exact empirical observational entropy of a binary projective detector with unequal positive ranks on a qubit register determines this count for every known sample size. A lossless index costs as many bits as the count itself. With the report type fixed, two known detector settings admit one numerical entropy threshold with opposite decision directions. On a common sequence of sample sizes, exact purity has a positive error floor at one setting and exact half-order R\\'enyi entropy has inverse-square-root error at the other. A third-order test uses one decision rule throughout the intervening interval. Steane-code calculations show why preserving calibration information and ranking syndrome partitions by an entropy score are different tasks.",
+      "tags": [
+        "arXiv",
+        "quant-ph"
+      ],
+      "url": "https://arxiv.org/abs/2612.45816",
+      "pdfUrl": "https://arxiv.org/pdf/2612.45816"
+    },
+    {
+      "id": "arxiv:2612.45436",
+      "title": "Symmetry constraints on non-Markovian master equations",
+      "subtitle": "ARXIV · QUANT-PH · PREPRINT SIGNAL",
+      "category": "RESEARCH FEED / 研究动态",
+      "source": "arXiv",
+      "sourceId": "arxiv-quant-ph",
+      "sourceCategory": "arXiv · quant-ph",
+      "author": "Alessandra Colla, Andrea Smirne",
+      "date": "2026.12.30",
+      "publishedAt": "2026-12-30T05:45:11.381Z",
+      "summary": "arXiv:2612.45436v1 Announce Type: new Abstract: We characterize the structure and microscopic origin of non-Markovian, time-local master equations that are covariant under a symmetry group. We show that the canonical splitting of the master equation into Hamiltonian and dissipative part obey separate covariance, and discuss the resulting structural constraints on the renormalized Hamiltonian, as well as on the sets of Lindblad operators and their associated rates. We further delineate the properties needed in a microscopic model to imply exact covariance of the reduced dynamics, namely the presence of global symmetries on the system-environment Hamiltonian, and an appropriate choice of environmental initial state. Through illustrative case studies, we show the varying degrees of simplification of the exact time-local master equations depending on their dynamical symmetries, and discuss implications on nonequilibrium thermodynamic quantities.",
+      "content": "arXiv:2612.45436v1 Announce Type: new Abstract: We characterize the structure and microscopic origin of non-Markovian, time-local master equations that are covariant under a symmetry group. We show that the canonical splitting of the master equation into Hamiltonian and dissipative part obey separate covariance, and discuss the resulting structural constraints on the renormalized Hamiltonian, as well as on the sets of Lindblad operators and their associated rates. We further delineate the properties needed in a microscopic model to imply exact covariance of the reduced dynamics, namely the presence of global symmetries on the system-environment Hamiltonian, and an appropriate choice of environmental initial state. Through illustrative case studies, we show the varying degrees of simplification of the exact time-local master equations depending on their dynamical symmetries, and discuss implications on nonequilibrium thermodynamic quantities.",
+      "tags": [
+        "arXiv",
+        "quant-ph"
+      ],
+      "url": "https://arxiv.org/abs/2612.45436",
+      "pdfUrl": "https://arxiv.org/pdf/2612.45436"
+    },
+    {
+      "id": "arxiv:2612.45458",
+      "title": "Self-referenced phase correction for coherent beam combining with tapped light",
+      "subtitle": "ARXIV · QUANT-PH · PREPRINT SIGNAL",
+      "category": "RESEARCH FEED / 研究动态",
+      "source": "arXiv",
+      "sourceId": "arxiv-quant-ph",
+      "sourceCategory": "arXiv · quant-ph",
+      "author": "Mojdeh S. Najafabadi, Nikolay Kalinin, Luis L. S\\'anchez-Soto, Gerd Leuchs",
+      "date": "2026.12.30",
+      "publishedAt": "2026-12-30T05:45:11.381Z",
+      "summary": "arXiv:2612.45458v1 Announce Type: new Abstract: Combining $N$ optical fields into a single mode is both a route to high-power lasers and the basic interference task of programmable photonic processors. In both cases, relative phase drift degrades the output. We study to what extent this drift can be corrected using only light tapped from the input fields. A Fourier-transform interferometer maps the phase of each input onto an intensity signal that measures its deviation from the collective array phase, without requiring an external reference. We analyse this correction within a common multimode quantum framework that includes vacuum fluctuations and implements the correction through all-optical cross-Kerr interactions. The correction becomes increasingly advantageous as the phase noise and the photon number in the tapped fields increase. For arrays with $N\\gtrsim20$ modes, the resulting efficiency is nearly independent of $N$. In the bright limit, quantum noise and tapping loss vanish and the residual deficit is set by a higher-order classical error that a correction linear in intensity cannot remove. With the $\\pi/2$ shift used in phase contrast it scales initially as $\\sigma^{4}/2$ for a phase-noise width $\\sigma$ (the standard deviation of the relative phase fluctuations), compared with $\\sigma^{2}$ without correction, and a smaller shift $\\theta$ lowers it by a factor $\\tan^{2}(\\theta/2)$. In the all-optical version, self-phase modulation of the signal must be compensated.",
+      "content": "arXiv:2612.45458v1 Announce Type: new Abstract: Combining $N$ optical fields into a single mode is both a route to high-power lasers and the basic interference task of programmable photonic processors. In both cases, relative phase drift degrades the output. We study to what extent this drift can be corrected using only light tapped from the input fields. A Fourier-transform interferometer maps the phase of each input onto an intensity signal that measures its deviation from the collective array phase, without requiring an external reference. We analyse this correction within a common multimode quantum framework that includes vacuum fluctuations and implements the correction through all-optical cross-Kerr interactions. The correction becomes increasingly advantageous as the phase noise and the photon number in the tapped fields increase. For arrays with $N\\gtrsim20$ modes, the resulting efficiency is nearly independent of $N$. In the bright limit, quantum noise and tapping loss vanish and the residual deficit is set by a higher-order classical error that a correction linear in intensity cannot remove. With the $\\pi/2$ shift used in phase contrast it scales initially as $\\sigma^{4}/2$ for a phase-noise width $\\sigma$ (the standard deviation of the relative phase fluctuations), compared with $\\sigma^{2}$ without correction, and a smaller shift $\\theta$ lowers it by a factor $\\tan^{2}(\\theta/2)$. In the all-optical version, self-phase modulation of the signal must be compensated.",
+      "tags": [
+        "arXiv",
+        "quant-ph"
+      ],
+      "url": "https://arxiv.org/abs/2612.45458",
+      "pdfUrl": "https://arxiv.org/pdf/2612.45458"
+    },
+    {
+      "id": "arxiv:2612.45463",
+      "title": "Adapting Quantum Codes to New Errors",
+      "subtitle": "ARXIV · QUANT-PH · PREPRINT SIGNAL",
+      "category": "RESEARCH FEED / 研究动态",
+      "source": "arXiv",
+      "sourceId": "arxiv-quant-ph",
+      "sourceCategory": "arXiv · quant-ph",
+      "author": "Ning Bao, Christian Ferko, Jacob March",
+      "date": "2026.12.30",
+      "publishedAt": "2026-12-30T05:45:11.381Z",
+      "summary": "arXiv:2612.45463v1 Announce Type: new Abstract: Quantum error correcting codes are typically designed to correct arbitrary errors acting on up to a specified number of qubits, a requirement which limits their rate via the quantum Singleton bound. In practice, however, only a few specific multi-qubit errors may occur frequently enough to warrant correction, and new ones may become important as a device is characterized and improved. We present an algorithm that adapts an existing quantum error correcting code to correct additional, possibly non-Pauli, errors while seeking to minimize the number of added physical qubits. We use machine learning to rank several specialized code construction procedures, with direct minimization of the Knill-Laflamme loss as a fallback. On a benchmark of 110 problems involving up to 32 physical qubits, our algorithm solves an average of 96.7 problems within five minutes per problem, compared with 80.0 for the strongest of three competing approaches.",
+      "content": "arXiv:2612.45463v1 Announce Type: new Abstract: Quantum error correcting codes are typically designed to correct arbitrary errors acting on up to a specified number of qubits, a requirement which limits their rate via the quantum Singleton bound. In practice, however, only a few specific multi-qubit errors may occur frequently enough to warrant correction, and new ones may become important as a device is characterized and improved. We present an algorithm that adapts an existing quantum error correcting code to correct additional, possibly non-Pauli, errors while seeking to minimize the number of added physical qubits. We use machine learning to rank several specialized code construction procedures, with direct minimization of the Knill-Laflamme loss as a fallback. On a benchmark of 110 problems involving up to 32 physical qubits, our algorithm solves an average of 96.7 problems within five minutes per problem, compared with 80.0 for the strongest of three competing approaches.",
+      "tags": [
+        "arXiv",
+        "quant-ph"
+      ],
+      "url": "https://arxiv.org/abs/2612.45463",
+      "pdfUrl": "https://arxiv.org/pdf/2612.45463"
+    },
+    {
+      "id": "arxiv:2612.45487",
+      "title": "Device-independent quantum key distribution secure against memory effects",
+      "subtitle": "ARXIV · QUANT-PH · PREPRINT SIGNAL",
+      "category": "RESEARCH FEED / 研究动态",
+      "source": "arXiv",
+      "sourceId": "arxiv-quant-ph",
+      "sourceCategory": "arXiv · quant-ph",
+      "author": "Martin Sandfuchs, Renato Renner",
+      "date": "2026.12.30",
+      "publishedAt": "2026-12-30T05:45:11.381Z",
+      "summary": "arXiv:2612.45487v1 Announce Type: new Abstract: Device memory poses significant challenges to the security of device-independent quantum key distribution (DI-QKD) protocols. Existing techniques, such as the entropy accumulation theorem (EAT), only work if the public announcements in a given round reveal little or nothing about prior rounds. When this condition fails, protocols which are secure against collective attacks can become insecure. To overcome this limitation, we introduce an additional sampling step where the protocol rounds are split into blocks and only one round of each block is kept. We show that this sampling procedure allows for an EAT which works without needing any Markov-chain assumption. The price is a reduction of the asymptotic key rate. We apply this technique to the DI-QKD protocol with random post-selection to show that DI-QKD is possible at a detection efficiency of $\\eta \\approx 68.5\\%$. Our proof is based on multi-index Schatten norms and may be of independent interest.",
+      "content": "arXiv:2612.45487v1 Announce Type: new Abstract: Device memory poses significant challenges to the security of device-independent quantum key distribution (DI-QKD) protocols. Existing techniques, such as the entropy accumulation theorem (EAT), only work if the public announcements in a given round reveal little or nothing about prior rounds. When this condition fails, protocols which are secure against collective attacks can become insecure. To overcome this limitation, we introduce an additional sampling step where the protocol rounds are split into blocks and only one round of each block is kept. We show that this sampling procedure allows for an EAT which works without needing any Markov-chain assumption. The price is a reduction of the asymptotic key rate. We apply this technique to the DI-QKD protocol with random post-selection to show that DI-QKD is possible at a detection efficiency of $\\eta \\approx 68.5\\%$. Our proof is based on multi-index Schatten norms and may be of independent interest.",
+      "tags": [
+        "arXiv",
+        "quant-ph"
+      ],
+      "url": "https://arxiv.org/abs/2612.45487",
+      "pdfUrl": "https://arxiv.org/pdf/2612.45487"
+    },
+    {
+      "id": "arxiv:2612.45535",
+      "title": "Large Scale Quantum Time Photonic Ising Machine",
+      "subtitle": "ARXIV · QUANT-PH · PREPRINT SIGNAL",
+      "category": "RESEARCH FEED / 研究动态",
+      "source": "arXiv",
+      "sourceId": "arxiv-quant-ph",
+      "sourceCategory": "arXiv · quant-ph",
+      "author": "Mario Zitelli, Marcello Calvanese Strinati, Claudio Conti",
+      "date": "2026.12.30",
+      "publishedAt": "2026-12-30T05:45:11.381Z",
+      "summary": "arXiv:2612.45535v1 Announce Type: new Abstract: We propose a quantum photonic Ising machine for the analog computation of the Ising Hamiltonian via photon counting. In this approach, temporal bins are amplitude-modulated to encode both coupling coefficients and spins. Operating in the classical regime, the Ising Hamiltonian is evaluated from the optical spectrum; in the quantum regime, output photon counts yield the Hamiltonian by exploiting quantum parallelism. The efficiency with which this photonic architecture addresses optimization problems establishes it as a high-speed, room-temperature quantum computer capable of scaling to a large number of qubits.",
+      "content": "arXiv:2612.45535v1 Announce Type: new Abstract: We propose a quantum photonic Ising machine for the analog computation of the Ising Hamiltonian via photon counting. In this approach, temporal bins are amplitude-modulated to encode both coupling coefficients and spins. Operating in the classical regime, the Ising Hamiltonian is evaluated from the optical spectrum; in the quantum regime, output photon counts yield the Hamiltonian by exploiting quantum parallelism. The efficiency with which this photonic architecture addresses optimization problems establishes it as a high-speed, room-temperature quantum computer capable of scaling to a large number of qubits.",
+      "tags": [
+        "arXiv",
+        "quant-ph"
+      ],
+      "url": "https://arxiv.org/abs/2612.45535",
+      "pdfUrl": "https://arxiv.org/pdf/2612.45535"
+    },
+    {
+      "id": "arxiv:2612.45580",
+      "title": "Twisted ring encoding for discrete angular optimization",
+      "subtitle": "ARXIV · QUANT-PH · PREPRINT SIGNAL",
+      "category": "RESEARCH FEED / 研究动态",
+      "source": "arXiv",
+      "sourceId": "arxiv-quant-ph",
+      "sourceCategory": "arXiv · quant-ph",
+      "author": "Mitchell M. Bordelon",
+      "date": "2026.12.30",
+      "publishedAt": "2026-12-30T05:45:11.381Z",
+      "summary": "arXiv:2612.45580v1 Announce Type: new Abstract: We present a method for encoding discrete angles with $2n$ levels in $n$ qubits using a frustrated Ising ring and apply it to quantum optimization. The ring consists of $n-1$ ferromagnetic bonds and one antiferromagnetic twist bond, which create $2n$ degenerate ground states that form a cycle under single spin flips. These states are the codewords of the Johnson (twisted ring, or M\\\"obius) code and map to the vertices of a $2n$-sided zonogon, one per angle. We show that the phase factor $e^{i\\theta}$ is an exact linear function of the $n$ spins. Consequently, any pairwise cost built only from odd harmonics of each angle, together with arbitrary single-angle costs, compiles to an exact two-body Ising Hamiltonian with $n$ qubits per variable. We prove that two-body terms on twisted ring registers express exactly this class, and that no ancilla-free encoding with one codeword per value, one register per variable, and two-body couplers can represent it with fewer qubits. When $2n$ is a power of two or $n$ is an odd prime, the same bound holds for first-harmonic costs alone, as in PSK MIMO detection, phase-only beamforming, and phase synchronization. Such costs also leave every ground state valid at any positive ring strength, as invalid states map strictly inside the zonogon. We also give a constraint-preserving mixer with an exactly solvable spectrum and an $O(n)$ state-preparation circuit. As an initial test, we compare the twisted ring with binary, domain wall, and one-hot encodings in noiseless QAOA simulations of 8-PSK MIMO detection, a gate-model setting that favors binary encoding. The twisted ring matches the approximation ratios of one-hot with half the qubits and, for the circuits tested, about a third of the CNOTs. With the twisted ring mixer, binary reaches the same ratios with fewer qubits, but it cannot represent these costs with two-body couplers alone.",
+      "content": "arXiv:2612.45580v1 Announce Type: new Abstract: We present a method for encoding discrete angles with $2n$ levels in $n$ qubits using a frustrated Ising ring and apply it to quantum optimization. The ring consists of $n-1$ ferromagnetic bonds and one antiferromagnetic twist bond, which create $2n$ degenerate ground states that form a cycle under single spin flips. These states are the codewords of the Johnson (twisted ring, or M\\\"obius) code and map to the vertices of a $2n$-sided zonogon, one per angle. We show that the phase factor $e^{i\\theta}$ is an exact linear function of the $n$ spins. Consequently, any pairwise cost built only from odd harmonics of each angle, together with arbitrary single-angle costs, compiles to an exact two-body Ising Hamiltonian with $n$ qubits per variable. We prove that two-body terms on twisted ring registers express exactly this class, and that no ancilla-free encoding with one codeword per value, one register per variable, and two-body couplers can represent it with fewer qubits. When $2n$ is a power of two or $n$ is an odd prime, the same bound holds for first-harmonic costs alone, as in PSK MIMO detection, phase-only beamforming, and phase synchronization. Such costs also leave every ground state valid at any positive ring strength, as invalid states map strictly inside the zonogon. We also give a constraint-preserving mixer with an exactly solvable spectrum and an $O(n)$ state-preparation circuit. As an initial test, we compare the twisted ring with binary, domain wall, and one-hot encodings in noiseless QAOA simulations of 8-PSK MIMO detection, a gate-model setting that favors binary encoding. The twisted ring matches the approximation ratios of one-hot with half the qubits and, for the circuits tested, about a third of the CNOTs. With the twisted ring mixer, binary reaches the same ratios with fewer qubits, but it cannot represent these costs with two-body couplers alone.",
+      "tags": [
+        "arXiv",
+        "quant-ph"
+      ],
+      "url": "https://arxiv.org/abs/2612.45580",
+      "pdfUrl": "https://arxiv.org/pdf/2612.45580"
+    },
+    {
+      "id": "arxiv:2612.45598",
+      "title": "QMA-Completeness of Unweighted Two-Local Hamiltonians with a Fixed Interaction",
+      "subtitle": "ARXIV · QUANT-PH · PREPRINT SIGNAL",
+      "category": "RESEARCH FEED / 研究动态",
+      "source": "arXiv",
+      "sourceId": "arxiv-quant-ph",
+      "sourceCategory": "arXiv · quant-ph",
+      "author": "Elad Hecker",
+      "date": "2026.12.30",
+      "publishedAt": "2026-12-30T05:45:11.381Z",
+      "summary": "arXiv:2612.45598v1 Announce Type: new Abstract: We study the complexity of the Local Hamiltonian problem when every local term is an occurrence of the same fixed interaction with unit coupling strength. We establish QMA-completeness for the fixed two-qubit interaction $h=Z\\otimes Z+X\\otimes Y-Y\\otimes X$ on simple directed graphs, without restrictions on the state space. To our knowledge, our November 2026 manuscript provided the first publicly reported result of this kind. Our construction adapts the strong-from-weak perturbative gadget approach of Cao and Nagaj to the single-interaction setting, exploiting swap asymmetry to generate excitation penalties and effective interactions using the same local matrix. As a consequence, we establish QMA-completeness for a fixed rank-three two-qubit projector. We further obtain a complete complexity classification of the interaction family $h^{\\alpha,\\beta}=\\alpha Z\\otimes Z+\\beta(X\\otimes Y-Y\\otimes X)$. In particular, adding an arbitrarily weak but fixed antisymmetric exchange component to the antiferromagnetic Ising interaction yields a QMA-complete problem. For size-dependent interactions approaching the classical limit, we show that the strength of the nonclassical perturbation sets the transition scale between NP-completeness at coarser inverse-polynomial relative energy resolutions and QMA-completeness at finer ones. Near the frustration-free boundary, we establish an analogous transition between polynomial-time solvability and QMA-completeness governed by the rate of approach to the boundary at a prescribed relative energy resolution. Remarkably, QMA-completeness can persist even when the full Hamiltonian converges in operator norm to its classical counterpart or when its total frustration tends uniformly to zero.",
+      "content": "arXiv:2612.45598v1 Announce Type: new Abstract: We study the complexity of the Local Hamiltonian problem when every local term is an occurrence of the same fixed interaction with unit coupling strength. We establish QMA-completeness for the fixed two-qubit interaction $h=Z\\otimes Z+X\\otimes Y-Y\\otimes X$ on simple directed graphs, without restrictions on the state space. To our knowledge, our November 2026 manuscript provided the first publicly reported result of this kind. Our construction adapts the strong-from-weak perturbative gadget approach of Cao and Nagaj to the single-interaction setting, exploiting swap asymmetry to generate excitation penalties and effective interactions using the same local matrix. As a consequence, we establish QMA-completeness for a fixed rank-three two-qubit projector. We further obtain a complete complexity classification of the interaction family $h^{\\alpha,\\beta}=\\alpha Z\\otimes Z+\\beta(X\\otimes Y-Y\\otimes X)$. In particular, adding an arbitrarily weak but fixed antisymmetric exchange component to the antiferromagnetic Ising interaction yields a QMA-complete problem. For size-dependent interactions approaching the classical limit, we show that the strength of the nonclassical perturbation sets the transition scale between NP-completeness at coarser inverse-polynomial relative energy resolutions and QMA-completeness at finer ones. Near the frustration-free boundary, we establish an analogous transition between polynomial-time solvability and QMA-completeness governed by the rate of approach to the boundary at a prescribed relative energy resolution. Remarkably, QMA-completeness can persist even when the full Hamiltonian converges in operator norm to its classical counterpart or when its total frustration tends uniformly to zero.",
+      "tags": [
+        "arXiv",
+        "quant-ph"
+      ],
+      "url": "https://arxiv.org/abs/2612.45598",
+      "pdfUrl": "https://arxiv.org/pdf/2612.45598"
+    },
+    {
+      "id": "arxiv:2612.45413",
+      "title": "Quantum entropies in spacetime",
+      "subtitle": "ARXIV · QUANT-PH · PREPRINT SIGNAL",
+      "category": "RESEARCH FEED / 研究动态",
+      "source": "arXiv",
+      "sourceId": "arxiv-quant-ph",
+      "sourceCategory": "arXiv · quant-ph",
+      "author": "Carla Ferradini, Ramona Wolf, Renato Renner",
+      "date": "2026.12.30",
+      "publishedAt": "2026-12-30T05:45:11.380Z",
+      "summary": "arXiv:2612.45413v1 Announce Type: new Abstract: Conditional entropies quantify the uncertainty about a quantum system given access to another. According to the standard definition, the two systems must be space-like separated. Here we introduce a conditional entropy that applies to subsystems arranged arbitrarily in spacetime, possibly time-like separated. Our entropy fulfils three desiderata: (i) it has an operational meaning, (ii) in the usual space-like case it reduces to the smooth min- or max-entropy, depending on an error parameter, and (iii) it satisfies natural properties on discarding and composing information, i.e., strong subadditivity and chain rules. Furthermore, for many copies, the entropy per copy converges to a single-letter quantity. This generalises the conditional von Neumann entropy to spacetime.",
+      "content": "arXiv:2612.45413v1 Announce Type: new Abstract: Conditional entropies quantify the uncertainty about a quantum system given access to another. According to the standard definition, the two systems must be space-like separated. Here we introduce a conditional entropy that applies to subsystems arranged arbitrarily in spacetime, possibly time-like separated. Our entropy fulfils three desiderata: (i) it has an operational meaning, (ii) in the usual space-like case it reduces to the smooth min- or max-entropy, depending on an error parameter, and (iii) it satisfies natural properties on discarding and composing information, i.e., strong subadditivity and chain rules. Furthermore, for many copies, the entropy per copy converges to a single-letter quantity. This generalises the conditional von Neumann entropy to spacetime.",
+      "tags": [
+        "arXiv",
+        "quant-ph"
+      ],
+      "url": "https://arxiv.org/abs/2612.45413",
+      "pdfUrl": "https://arxiv.org/pdf/2612.45413"
+    },
+    {
+      "id": "arxiv:2612.45418",
+      "title": "Percolation and the Communication Cost of Recovering a Monitored Surface-Code Qubit",
+      "subtitle": "ARXIV · QUANT-PH · PREPRINT SIGNAL",
+      "category": "RESEARCH FEED / 研究动态",
+      "source": "arXiv",
+      "sourceId": "arxiv-quant-ph",
+      "sourceCategory": "arXiv · quant-ph",
+      "author": "Ming-Rui Li, Shi-Xin Zhang, Shuo Liu",
+      "date": "2026.12.30",
+      "publishedAt": "2026-12-30T05:45:11.380Z",
+      "summary": "arXiv:2612.45418v1 Announce Type: new Abstract: With perfect readout, measuring more qubits can reduce the classical communication needed to recover a Bell pair. We study a planar surface code entangled with a reference qubit. Alice receives the outcomes of one round of random destructive $X$ measurements at publicly known locations, and Bob retains the unmeasured qubits. We assume independent noise for which the full record permits reliable phase decoding but Bob's qubits alone do not. Bob's mean success probability for spin decoding sets a ceiling on the Bell fidelity. For any fixed target $F_*>1/2$ that stays a constant margin below this ceiling, we prove that the minimum worst-case cost is $\\Theta(n\\ln(2+n))$ bits with or without feedback, where $n$ is the effective span of the code. As the measurement rate $1/2-\\zeta$ approaches percolation, frustration across multiple length scales suppresses Bob's unassisted phase-noise tolerance to $\\Theta(\\zeta/\\ln(1/\\zeta))$. With perfect readout, however, one parity bit conveys the exact relative sign across a long measured path. On an unrotated square of code distance $H$, these paths reduce $n$ from order $H$ at fixed subcritical rates in this regime to unity at percolation. In the absence of spin flips, the cost for any fixed $1/2<F_*<3/4$ then drops from $\\Theta(H\\ln H)$ bits to $\\Theta(1)$. Yet the same paths destroy entanglement when they connect the logical-$X$ boundaries, so increasing the measurement rate can reverse the preferred orientation of a rectangular patch.",
+      "content": "arXiv:2612.45418v1 Announce Type: new Abstract: With perfect readout, measuring more qubits can reduce the classical communication needed to recover a Bell pair. We study a planar surface code entangled with a reference qubit. Alice receives the outcomes of one round of random destructive $X$ measurements at publicly known locations, and Bob retains the unmeasured qubits. We assume independent noise for which the full record permits reliable phase decoding but Bob's qubits alone do not. Bob's mean success probability for spin decoding sets a ceiling on the Bell fidelity. For any fixed target $F_*>1/2$ that stays a constant margin below this ceiling, we prove that the minimum worst-case cost is $\\Theta(n\\ln(2+n))$ bits with or without feedback, where $n$ is the effective span of the code. As the measurement rate $1/2-\\zeta$ approaches percolation, frustration across multiple length scales suppresses Bob's unassisted phase-noise tolerance to $\\Theta(\\zeta/\\ln(1/\\zeta))$. With perfect readout, however, one parity bit conveys the exact relative sign across a long measured path. On an unrotated square of code distance $H$, these paths reduce $n$ from order $H$ at fixed subcritical rates in this regime to unity at percolation. In the absence of spin flips, the cost for any fixed $1/2<F_*<3/4$ then drops from $\\Theta(H\\ln H)$ bits to $\\Theta(1)$. Yet the same paths destroy entanglement when they connect the logical-$X$ boundaries, so increasing the measurement rate can reverse the preferred orientation of a rectangular patch.",
+      "tags": [
+        "arXiv",
+        "quant-ph"
+      ],
+      "url": "https://arxiv.org/abs/2612.45418",
+      "pdfUrl": "https://arxiv.org/pdf/2612.45418"
+    },
+    {
+      "id": "arxiv:2612.45422",
+      "title": "Fermionic mixed-state entanglement from correlations alone",
+      "subtitle": "ARXIV · QUANT-PH · PREPRINT SIGNAL",
+      "category": "RESEARCH FEED / 研究动态",
+      "source": "arXiv",
+      "sourceId": "arxiv-quant-ph",
+      "sourceCategory": "arXiv · quant-ph",
+      "author": "Ali G. Moghaddam, Saeed H. Abedinpour, Teemu Ojanen",
+      "date": "2026.12.30",
+      "publishedAt": "2026-12-30T05:45:11.380Z",
+      "summary": "arXiv:2612.45422v1 Announce Type: new Abstract: Entanglement is a central resource in quantum information science and a key diagnostic of many-body systems, yet quantifying it for mixed states remains a formidable challenge. Even computable measures such as the logarithmic negativity require the full many-body density matrix. Two-point correlations, by contrast, are efficiently computable with standard many-body methods and routinely measured in quantum simulators. Here we develop a framework for detecting and estimating mixed-state entanglement in interacting fermionic systems from two-point correlations alone, and obtain easily computable expressions in terms of the correlation matrix that apply to any fermionic state. The indicators form three families, parameterized by a R\\'enyi index, which are non-negative, vanish if and only if the inter-subsystem correlations vanish, and are independent of the Fock basis choice. For suitable index ranges, all indicators are provably monotone under non-selective local orbital measurements for arbitrary states, and one family is moreover non-increasing under general local Gaussian channels. A no-go result shows that no such indicator can be monotone under selective local orbital measurements, so our indicators attain the strongest monotonicity possible within this framework. Simulations of free and interacting fermionic chains, including topological and strongly correlated regimes, show how well the indicators capture mixed-state entanglement. Our results clarify both the power and the fundamental limits of the correlation matrix as a probe of entanglement beyond pure states, turning it, already available from standard calculations and experiments, into a practical tool for studying mixed-state entanglement in many-body systems, quantum simulators and quantum computers.",
+      "content": "arXiv:2612.45422v1 Announce Type: new Abstract: Entanglement is a central resource in quantum information science and a key diagnostic of many-body systems, yet quantifying it for mixed states remains a formidable challenge. Even computable measures such as the logarithmic negativity require the full many-body density matrix. Two-point correlations, by contrast, are efficiently computable with standard many-body methods and routinely measured in quantum simulators. Here we develop a framework for detecting and estimating mixed-state entanglement in interacting fermionic systems from two-point correlations alone, and obtain easily computable expressions in terms of the correlation matrix that apply to any fermionic state. The indicators form three families, parameterized by a R\\'enyi index, which are non-negative, vanish if and only if the inter-subsystem correlations vanish, and are independent of the Fock basis choice. For suitable index ranges, all indicators are provably monotone under non-selective local orbital measurements for arbitrary states, and one family is moreover non-increasing under general local Gaussian channels. A no-go result shows that no such indicator can be monotone under selective local orbital measurements, so our indicators attain the strongest monotonicity possible within this framework. Simulations of free and interacting fermionic chains, including topological and strongly correlated regimes, show how well the indicators capture mixed-state entanglement. Our results clarify both the power and the fundamental limits of the correlation matrix as a probe of entanglement beyond pure states, turning it, already available from standard calculations and experiments, into a practical tool for studying mixed-state entanglement in many-body systems, quantum simulators and quantum computers.",
+      "tags": [
+        "arXiv",
+        "quant-ph"
+      ],
+      "url": "https://arxiv.org/abs/2612.45422",
+      "pdfUrl": "https://arxiv.org/pdf/2612.45422"
+    },
+    {
+      "id": "arxiv:2612.45424",
+      "title": "Leveraging Flexible Auxiliary Qubit Placement for Lattice Surgery Compilation on Color Codes",
+      "subtitle": "ARXIV · QUANT-PH · PREPRINT SIGNAL",
+      "category": "RESEARCH FEED / 研究动态",
+      "source": "arXiv",
+      "sourceId": "arxiv-quant-ph",
+      "sourceCategory": "arXiv · quant-ph",
+      "author": "Hsuan-Chu Chen, Laura S. Herzog, Robert Wille",
+      "date": "2026.12.30",
+      "publishedAt": "2026-12-30T05:45:11.380Z",
+      "summary": "arXiv:2612.45424v1 Announce Type: new Abstract: Topological quantum error correcting codes are among the leading candidates for fault-tolerant large-scale quantum computation. Lattice surgery has emerged as a core paradigm for performing logical operations on two-dimensional architectures with nearest-neighbor connectivity using topological codes in general. Yet compilation efforts in this context have so far focused almost exclusively on the surface code. The color code, however, offers advantages over the surface code in this setting - in particular, the more flexible structure of its logical operators and the availability of transversal single-qubit Clifford gates. Yet color code compilation remains largely underexplored. In this work, we utilize the flexibility to move logical qubits during the measurement-based execution of the CNOT gate, applied to color codes. While this offers substantial potential, existing compilers utilize this degree of freedom just in a \"coarse-grained\" fashion, i.e., they do not explicitly specify the position of the auxiliary qubit during CNOT execution, effectively treating the entire path as blocked throughout as a simplifying assumption. Here, we leverage this flexibility: by separating the two phases of the lattice surgery CNOT, many crossing paths can be routed in parallel by a suitable choice of auxiliary qubit positions. This \"fine-grained\" routing applies directly to static logical qubit allocations, where control and target qubits remain fixed, and the auxiliary qubit is chosen somewhere along the shortest available path. Furthermore, the flexibility to place the auxiliary qubit can naturally be extended beyond the path itself, leading to the exploitation of movable logical qubits. Evaluations demonstrate that the \"fine-grained\" approach substantially reduces routed circuit depth compared to both the static and dynamic \"coarse-grained\" compilation schemes.",
+      "content": "arXiv:2612.45424v1 Announce Type: new Abstract: Topological quantum error correcting codes are among the leading candidates for fault-tolerant large-scale quantum computation. Lattice surgery has emerged as a core paradigm for performing logical operations on two-dimensional architectures with nearest-neighbor connectivity using topological codes in general. Yet compilation efforts in this context have so far focused almost exclusively on the surface code. The color code, however, offers advantages over the surface code in this setting - in particular, the more flexible structure of its logical operators and the availability of transversal single-qubit Clifford gates. Yet color code compilation remains largely underexplored. In this work, we utilize the flexibility to move logical qubits during the measurement-based execution of the CNOT gate, applied to color codes. While this offers substantial potential, existing compilers utilize this degree of freedom just in a \"coarse-grained\" fashion, i.e., they do not explicitly specify the position of the auxiliary qubit during CNOT execution, effectively treating the entire path as blocked throughout as a simplifying assumption. Here, we leverage this flexibility: by separating the two phases of the lattice surgery CNOT, many crossing paths can be routed in parallel by a suitable choice of auxiliary qubit positions. This \"fine-grained\" routing applies directly to static logical qubit allocations, where control and target qubits remain fixed, and the auxiliary qubit is chosen somewhere along the shortest available path. Furthermore, the flexibility to place the auxiliary qubit can naturally be extended beyond the path itself, leading to the exploitation of movable logical qubits. Evaluations demonstrate that the \"fine-grained\" approach substantially reduces routed circuit depth compared to both the static and dynamic \"coarse-grained\" compilation schemes.",
+      "tags": [
+        "arXiv",
+        "quant-ph"
+      ],
+      "url": "https://arxiv.org/abs/2612.45424",
+      "pdfUrl": "https://arxiv.org/pdf/2612.45424"
+    },
+    {
+      "id": "arxiv:2612.45429",
+      "title": "QEDO: software for certified audits of decoder optimality",
+      "subtitle": "ARXIV · QUANT-PH · PREPRINT SIGNAL",
+      "category": "RESEARCH FEED / 研究动态",
+      "source": "arXiv",
+      "sourceId": "arxiv-quant-ph",
+      "sourceCategory": "arXiv · quant-ph",
+      "author": "David Dentelski",
+      "date": "2026.12.30",
+      "publishedAt": "2026-12-30T05:45:11.380Z",
+      "summary": "arXiv:2612.45429v1 Announce Type: new Abstract: How far is a quantum error-correcting decoder from the best possible one? The optimal, coset maximum-likelihood error rate cannot be computed at useful sizes, so decoders are compared only with one another. We introduce QEDO, an open-source software package that gives a statistically certified upper bound on the headroom of any fixed decoder: the fraction of its logical failures that any decoder could avoid. On each simulated failure, it searches for competing fault configurations and marks the failure with a probability chosen so that marked failures are no more frequent than failures of the optimal decoder, even when the search is incomplete. The marks also bound the optimal logical error rate from below, so together with any decoder's error rate they give a certified interval for it. QEDO treats the decoder as a black box, or audits only the failed shots of a decoder run elsewhere, and accepts stabilizer codes and circuit-level noise models written as Stim circuits, including correlated channels with mutually exclusive outcomes. Applied to rotated surface, color, bivariate bicycle and hypergraph product codes, QEDO certifies, at 95% confidence per setting, that Guided Frontier is within 6% of optimal on the surface and color codes up to distance 7, while a better decoder could avoid at least 13% to 68% of the failures of correlated matching, BP+OSD and Relay-BP, depending on the code.",
+      "content": "arXiv:2612.45429v1 Announce Type: new Abstract: How far is a quantum error-correcting decoder from the best possible one? The optimal, coset maximum-likelihood error rate cannot be computed at useful sizes, so decoders are compared only with one another. We introduce QEDO, an open-source software package that gives a statistically certified upper bound on the headroom of any fixed decoder: the fraction of its logical failures that any decoder could avoid. On each simulated failure, it searches for competing fault configurations and marks the failure with a probability chosen so that marked failures are no more frequent than failures of the optimal decoder, even when the search is incomplete. The marks also bound the optimal logical error rate from below, so together with any decoder's error rate they give a certified interval for it. QEDO treats the decoder as a black box, or audits only the failed shots of a decoder run elsewhere, and accepts stabilizer codes and circuit-level noise models written as Stim circuits, including correlated channels with mutually exclusive outcomes. Applied to rotated surface, color, bivariate bicycle and hypergraph product codes, QEDO certifies, at 95% confidence per setting, that Guided Frontier is within 6% of optimal on the surface and color codes up to distance 7, while a better decoder could avoid at least 13% to 68% of the failures of correlated matching, BP+OSD and Relay-BP, depending on the code.",
+      "tags": [
+        "arXiv",
+        "quant-ph"
+      ],
+      "url": "https://arxiv.org/abs/2612.45429",
+      "pdfUrl": "https://arxiv.org/pdf/2612.45429"
+    },
+    {
+      "id": "arxiv:2612.45406",
+      "title": "Detecting bound and unbound entanglement in GKP states",
+      "subtitle": "ARXIV · QUANT-PH · PREPRINT SIGNAL",
+      "category": "RESEARCH FEED / 研究动态",
+      "source": "arXiv",
+      "sourceId": "arxiv-quant-ph",
+      "sourceCategory": "arXiv · quant-ph",
+      "author": "E. Shchukin, P. van Loock",
+      "date": "2026.12.30",
+      "publishedAt": "2026-12-30T05:45:11.349Z",
+      "summary": "arXiv:2612.45406v1 Announce Type: new Abstract: Standard approaches to detecting Gaussian entanglement exploit second-moment EPR-type correlations of phase-space variables via local, variance-based uncertainty relations. We extend these concepts to non-Gaussian states, specifically targeting Gottesman-Kitaev-Preskill (GKP) states. Starting from higher-moment uncertainty relations for characteristic functions, we develop a mathematical framework yielding a general family of state-optimizable entanglement witnesses. By construction, these witnesses are never triggered by Gaussian entanglement, regardless of its strength. Moreover, our optimized witnesses can detect arbitrarily weak entanglement in physical pure GKP Bell states and successfully identify entanglement in pure or lossy GKP Bell states where Gaussian witnesses always fail and existing non-Gaussian witnesses sometimes fail. We show that the optimal bound for states with a positive partial transpose (PPT) can exceed the separability bound. We construct physical two-mode PPT states for which two values of the characteristic function suffice to detect bound entanglement.",
+      "content": "arXiv:2612.45406v1 Announce Type: new Abstract: Standard approaches to detecting Gaussian entanglement exploit second-moment EPR-type correlations of phase-space variables via local, variance-based uncertainty relations. We extend these concepts to non-Gaussian states, specifically targeting Gottesman-Kitaev-Preskill (GKP) states. Starting from higher-moment uncertainty relations for characteristic functions, we develop a mathematical framework yielding a general family of state-optimizable entanglement witnesses. By construction, these witnesses are never triggered by Gaussian entanglement, regardless of its strength. Moreover, our optimized witnesses can detect arbitrarily weak entanglement in physical pure GKP Bell states and successfully identify entanglement in pure or lossy GKP Bell states where Gaussian witnesses always fail and existing non-Gaussian witnesses sometimes fail. We show that the optimal bound for states with a positive partial transpose (PPT) can exceed the separability bound. We construct physical two-mode PPT states for which two values of the characteristic function suffice to detect bound entanglement.",
+      "tags": [
+        "arXiv",
+        "quant-ph"
+      ],
+      "url": "https://arxiv.org/abs/2612.45406",
+      "pdfUrl": "https://arxiv.org/pdf/2612.45406"
+    },
     {
       "id": "psyarxiv:10.31234/osf.io/gf6sm_v1",
       "title": "Individual differences in eye movements dynamics of free viewing conscious and unconscious naturalistic scenes",
@@ -104,28 +1144,6 @@
       "doi": "10.31234/mkftp_v1"
     },
     {
-      "id": "psyarxiv:10.31234/osf.io/fj5nd",
-      "title": "“The Reports of My Death Are Greatly Exaggerated”: Humans Can Extract Unconscious Bigram Knowledge in the Artificial Grammar Learning Task",
-      "subtitle": "PSYARXIV · 精神分析 · PREPRINT SIGNAL",
-      "category": "RESEARCH FEED / 研究动态",
-      "source": "PsyArXiv",
-      "sourceId": "psyarxiv-psychoanalysis",
-      "sourceCategory": "PsyArXiv · 精神分析",
-      "author": "Andrei Preda, Andrei Razvan Costea, Adrian Opre, Răzvan Juchiș",
-      "date": "2026.11.23",
-      "publishedAt": "2026-11-23T10:44:35Z",
-      "summary": "Humans often appear to possess knowledge they cannot fully articulate. For instance, in the landmark artificial grammar learning (AGL) task, participants acquire knowledge of a complex regularity (grammar) that structures letter sequences, while typically claiming to have little or no subjective access to the regularity, suggesting that learning has been largely unconscious. A highly influential argument against this conclusion comes from studies showing that participants can identify simple letter pairs (bigrams) that the grammar is composed of when asked to do so. Consequently, the unconscious status of learning in AGL has remained highly controversial. Crucially, however, these latter studies have never measured participants’ subjective states when performing the bigram identifications but have assumed that bigram identification necessarily reveals conscious knowledge. In this paper, we test this critical assumption by employing novel bigram-based artificial grammars and, simultaneously, by measuring participants’ subjective access to their bigram knowledge. For generalization, we employed both typical letter stimuli and face stimuli. Participants (N = 188) memorized strings (of faces or letters) constructed from the grammars; subsequently, they classified novel strings (half grammatical, half nongrammatical), reporting subjective awareness trial-by-trial. We found that letter strings were classified above chance based both on unconscious and on conscious knowledge (all ps 10⁷), while data were insensitive for the faces condition (Bayes factors between 0.33 and 3). Our findings demonstrate unconscious learning of bigrams for letter strings, challenging the influential idea that accurate bigram knowledge necessarily reveals conscious knowledge.",
-      "content": "Humans often appear to possess knowledge they cannot fully articulate. For instance, in the landmark artificial grammar learning (AGL) task, participants acquire knowledge of a complex regularity (grammar) that structures letter sequences, while typically claiming to have little or no subjective access to the regularity, suggesting that learning has been largely unconscious. A highly influential argument against this conclusion comes from studies showing that participants can identify simple letter pairs (bigrams) that the grammar is composed of when asked to do so. Consequently, the unconscious status of learning in AGL has remained highly controversial. Crucially, however, these latter studies have never measured participants’ subjective states when performing the bigram identifications but have assumed that bigram identification necessarily reveals conscious knowledge. In this paper, we test this critical assumption by employing novel bigram-based artificial grammars and, simultaneously, by measuring participants’ subjective access to their bigram knowledge. For generalization, we employed both typical letter stimuli and face stimuli. Participants (N = 188) memorized strings (of faces or letters) constructed from the grammars; subsequently, they classified novel strings (half grammatical, half nongrammatical), reporting subjective awareness trial-by-trial. We found that letter strings were classified above chance based both on unconscious and on conscious knowledge (all ps 10⁷), while data were insensitive for the faces condition (Bayes factors between 0.33 and 3). Our findings demonstrate unconscious learning of bigrams for letter strings, challenging the influential idea that accurate bigram knowledge necessarily reveals conscious knowledge.",
-      "tags": [
-        "PsyArXiv",
-        "精神分析",
-        "psychoanalysis"
-      ],
-      "url": "https://doi.org/10.31234/osf.io/fj5nd",
-      "pdfUrl": "",
-      "doi": "10.31234/osf.io/fj5nd"
-    },
-    {
       "id": "psyarxiv:10.31234/osf.io/fj5nd_v2",
       "title": "“The Reports of My Death Are Greatly Exaggerated”: Humans Can Extract Unconscious Bigram Knowledge in the Artificial Grammar Learning Task",
       "subtitle": "PSYARXIV · 精神分析 · PREPRINT SIGNAL",
@@ -148,26 +1166,26 @@
       "doi": "10.31234/osf.io/fj5nd_v2"
     },
     {
-      "id": "psyarxiv:10.31234/osf.io/7jrqm",
-      "title": "A Multilevel Signal Detection Theory Approach to Unconscious Processing Research",
+      "id": "psyarxiv:10.31234/osf.io/fj5nd",
+      "title": "“The Reports of My Death Are Greatly Exaggerated”: Humans Can Extract Unconscious Bigram Knowledge in the Artificial Grammar Learning Task",
       "subtitle": "PSYARXIV · 精神分析 · PREPRINT SIGNAL",
       "category": "RESEARCH FEED / 研究动态",
       "source": "PsyArXiv",
       "sourceId": "psyarxiv-psychoanalysis",
       "sourceCategory": "PsyArXiv · 精神分析",
-      "author": "Ricardo Rey-Sáez, Alicia Franco-Martínez, Miguel A. Vadillo, Francisco Garre-Frutos",
-      "date": "2026.11.09",
-      "publishedAt": "2026-11-08T22:25:47Z",
-      "summary": "To test for unconscious processing, researchers typically compare measures of a stimulus’s influence on behavior with measures of awareness of that stimulus. Three common hypotheses are often tested: whether influence is significant while awareness is not (group-level dissociation), whether both measures are independent across participants (correlation), or whether influence persists when awareness is extrapolated to be zero (regression intercept). Conventional analyses suffer from three well-known methodological limitations: First, both measures often differ in scale and number of trials, complicating meaningful comparisons of their relative sensitivities. Second, analyses based on participant-level sensitivities ignore measurement error, which attenuates correlations and inflates regression intercepts, leading to misleading evidence for unconscious processing. Third, the correlation hypothesis requires evidence of null association, but conventional significance tests provide limited evidence for the absence of an effect. To address these problems, we introduce a multilevel signal detection theory (SDT) model that jointly analyzes trial-level responses from both measures and allows all three hypotheses to be tested directly while accounting for measurement error. The model supports both frequentist and Bayesian estimation, allowing researchers to run non-superiority tests and quantify evidence for null hypotheses using Bayes factors. We illustrate this approach through reanalyses of three published studies on unconscious processing. The {uSDT} R package provides an accessible way to fit the joint multilevel SDT model and evaluate all three hypotheses more rigorously.",
-      "content": "To test for unconscious processing, researchers typically compare measures of a stimulus’s influence on behavior with measures of awareness of that stimulus. Three common hypotheses are often tested: whether influence is significant while awareness is not (group-level dissociation), whether both measures are independent across participants (correlation), or whether influence persists when awareness is extrapolated to be zero (regression intercept). Conventional analyses suffer from three well-known methodological limitations: First, both measures often differ in scale and number of trials, complicating meaningful comparisons of their relative sensitivities. Second, analyses based on participant-level sensitivities ignore measurement error, which attenuates correlations and inflates regression intercepts, leading to misleading evidence for unconscious processing. Third, the correlation hypothesis requires evidence of null association, but conventional significance tests provide limited evidence for the absence of an effect. To address these problems, we introduce a multilevel signal detection theory (SDT) model that jointly analyzes trial-level responses from both measures and allows all three hypotheses to be tested directly while accounting for measurement error. The model supports both frequentist and Bayesian estimation, allowing researchers to run non-superiority tests and quantify evidence for null hypotheses using Bayes factors. We illustrate this approach through reanalyses of three published studies on unconscious processing. The {uSDT} R package provides an accessible way to fit the joint multilevel SDT model and evaluate all three hypotheses more rigorously.",
+      "author": "Andrei Preda, Andrei Razvan Costea, Adrian Opre, Răzvan Juchiș",
+      "date": "2026.11.23",
+      "publishedAt": "2026-11-23T10:44:35Z",
+      "summary": "Humans often appear to possess knowledge they cannot fully articulate. For instance, in the landmark artificial grammar learning (AGL) task, participants acquire knowledge of a complex regularity (grammar) that structures letter sequences, while typically claiming to have little or no subjective access to the regularity, suggesting that learning has been largely unconscious. A highly influential argument against this conclusion comes from studies showing that participants can identify simple letter pairs (bigrams) that the grammar is composed of when asked to do so. Consequently, the unconscious status of learning in AGL has remained highly controversial. Crucially, however, these latter studies have never measured participants’ subjective states when performing the bigram identifications but have assumed that bigram identification necessarily reveals conscious knowledge. In this paper, we test this critical assumption by employing novel bigram-based artificial grammars and, simultaneously, by measuring participants’ subjective access to their bigram knowledge. For generalization, we employed both typical letter stimuli and face stimuli. Participants (N = 188) memorized strings (of faces or letters) constructed from the grammars; subsequently, they classified novel strings (half grammatical, half nongrammatical), reporting subjective awareness trial-by-trial. We found that letter strings were classified above chance based both on unconscious and on conscious knowledge (all ps 10⁷), while data were insensitive for the faces condition (Bayes factors between 0.33 and 3). Our findings demonstrate unconscious learning of bigrams for letter strings, challenging the influential idea that accurate bigram knowledge necessarily reveals conscious knowledge.",
+      "content": "Humans often appear to possess knowledge they cannot fully articulate. For instance, in the landmark artificial grammar learning (AGL) task, participants acquire knowledge of a complex regularity (grammar) that structures letter sequences, while typically claiming to have little or no subjective access to the regularity, suggesting that learning has been largely unconscious. A highly influential argument against this conclusion comes from studies showing that participants can identify simple letter pairs (bigrams) that the grammar is composed of when asked to do so. Consequently, the unconscious status of learning in AGL has remained highly controversial. Crucially, however, these latter studies have never measured participants’ subjective states when performing the bigram identifications but have assumed that bigram identification necessarily reveals conscious knowledge. In this paper, we test this critical assumption by employing novel bigram-based artificial grammars and, simultaneously, by measuring participants’ subjective access to their bigram knowledge. For generalization, we employed both typical letter stimuli and face stimuli. Participants (N = 188) memorized strings (of faces or letters) constructed from the grammars; subsequently, they classified novel strings (half grammatical, half nongrammatical), reporting subjective awareness trial-by-trial. We found that letter strings were classified above chance based both on unconscious and on conscious knowledge (all ps 10⁷), while data were insensitive for the faces condition (Bayes factors between 0.33 and 3). Our findings demonstrate unconscious learning of bigrams for letter strings, challenging the influential idea that accurate bigram knowledge necessarily reveals conscious knowledge.",
       "tags": [
         "PsyArXiv",
         "精神分析",
         "psychoanalysis"
       ],
-      "url": "https://doi.org/10.31234/osf.io/7jrqm",
+      "url": "https://doi.org/10.31234/osf.io/fj5nd",
       "pdfUrl": "",
-      "doi": "10.31234/osf.io/7jrqm"
+      "doi": "10.31234/osf.io/fj5nd"
     },
     {
       "id": "psyarxiv:10.31234/osf.io/7jrqm_v1",
@@ -190,6 +1208,28 @@
       "url": "https://doi.org/10.31234/osf.io/7jrqm_v1",
       "pdfUrl": "",
       "doi": "10.31234/osf.io/7jrqm_v1"
+    },
+    {
+      "id": "psyarxiv:10.31234/osf.io/7jrqm",
+      "title": "A Multilevel Signal Detection Theory Approach to Unconscious Processing Research",
+      "subtitle": "PSYARXIV · 精神分析 · PREPRINT SIGNAL",
+      "category": "RESEARCH FEED / 研究动态",
+      "source": "PsyArXiv",
+      "sourceId": "psyarxiv-psychoanalysis",
+      "sourceCategory": "PsyArXiv · 精神分析",
+      "author": "Ricardo Rey-Sáez, Alicia Franco-Martínez, Miguel A. Vadillo, Francisco Garre-Frutos",
+      "date": "2026.11.09",
+      "publishedAt": "2026-11-08T22:25:47Z",
+      "summary": "To test for unconscious processing, researchers typically compare measures of a stimulus’s influence on behavior with measures of awareness of that stimulus. Three common hypotheses are often tested: whether influence is significant while awareness is not (group-level dissociation), whether both measures are independent across participants (correlation), or whether influence persists when awareness is extrapolated to be zero (regression intercept). Conventional analyses suffer from three well-known methodological limitations: First, both measures often differ in scale and number of trials, complicating meaningful comparisons of their relative sensitivities. Second, analyses based on participant-level sensitivities ignore measurement error, which attenuates correlations and inflates regression intercepts, leading to misleading evidence for unconscious processing. Third, the correlation hypothesis requires evidence of null association, but conventional significance tests provide limited evidence for the absence of an effect. To address these problems, we introduce a multilevel signal detection theory (SDT) model that jointly analyzes trial-level responses from both measures and allows all three hypotheses to be tested directly while accounting for measurement error. The model supports both frequentist and Bayesian estimation, allowing researchers to run non-superiority tests and quantify evidence for null hypotheses using Bayes factors. We illustrate this approach through reanalyses of three published studies on unconscious processing. The {uSDT} R package provides an accessible way to fit the joint multilevel SDT model and evaluate all three hypotheses more rigorously.",
+      "content": "To test for unconscious processing, researchers typically compare measures of a stimulus’s influence on behavior with measures of awareness of that stimulus. Three common hypotheses are often tested: whether influence is significant while awareness is not (group-level dissociation), whether both measures are independent across participants (correlation), or whether influence persists when awareness is extrapolated to be zero (regression intercept). Conventional analyses suffer from three well-known methodological limitations: First, both measures often differ in scale and number of trials, complicating meaningful comparisons of their relative sensitivities. Second, analyses based on participant-level sensitivities ignore measurement error, which attenuates correlations and inflates regression intercepts, leading to misleading evidence for unconscious processing. Third, the correlation hypothesis requires evidence of null association, but conventional significance tests provide limited evidence for the absence of an effect. To address these problems, we introduce a multilevel signal detection theory (SDT) model that jointly analyzes trial-level responses from both measures and allows all three hypotheses to be tested directly while accounting for measurement error. The model supports both frequentist and Bayesian estimation, allowing researchers to run non-superiority tests and quantify evidence for null hypotheses using Bayes factors. We illustrate this approach through reanalyses of three published studies on unconscious processing. The {uSDT} R package provides an accessible way to fit the joint multilevel SDT model and evaluate all three hypotheses more rigorously.",
+      "tags": [
+        "PsyArXiv",
+        "精神分析",
+        "psychoanalysis"
+      ],
+      "url": "https://doi.org/10.31234/osf.io/7jrqm",
+      "pdfUrl": "",
+      "doi": "10.31234/osf.io/7jrqm"
     },
     {
       "id": "psyarxiv:10.31234/osf.io/ekj29",
